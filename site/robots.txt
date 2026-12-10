@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /panelads
+Disallow: /api/
+
+Sitemap: https://corefetch.siwane.xyz/sitemap.xml

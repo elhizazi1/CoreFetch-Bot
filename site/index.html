@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8f9fd">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="description" content="Browse an independent catalog of Android apps that use Shizuku. Compare app editions, permissions, and APK versions, and find their official GitHub releases and other sources." data-i18n-content="pageDescription">
+<title data-i18n="pageTitle">CoreFetch — Shizuku App Catalog for Android</title>
+<link rel="canonical" href="https://corefetch.siwane.xyz/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CoreFetch">
+<meta property="og:url" content="https://corefetch.siwane.xyz/">
+<meta property="og:title" content="CoreFetch — Shizuku App Catalog for Android">
+<meta property="og:description" content="Browse an independent catalog of Android apps that use Shizuku. Compare app editions, permissions, and APK versions, and find their official GitHub releases and other sources.">
+<meta property="og:image" content="https://corefetch.siwane.xyz/corefetch-social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CoreFetch — Android app catalog">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CoreFetch — Shizuku App Catalog for Android">
+<meta name="twitter:description" content="Browse an independent catalog of Android apps that use Shizuku. Compare app editions, permissions, and APK versions, and find their official GitHub releases and other sources.">
+<meta name="twitter:image" content="https://corefetch.siwane.xyz/corefetch-social.png">
+<meta name="twitter:image:alt" content="CoreFetch — Android app catalog">
+<script src="/bootstrap.js"></script>
+<script src="/store.js" defer></script>
+<link rel="stylesheet" href="/store.css">
+<link rel="icon" type="image/png" href="/corefetch-icon.png">
+<link rel="apple-touch-icon" href="/corefetch-icon.png">
+<link rel="stylesheet" href="/privacy.css?v=2">
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" class="sprite">
+<symbol id="i-preferences" viewBox="0 0 24 24"><path d="M4 7h7m4 0h5M4 17h3m4 0h9"/><circle cx="13" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="14" rx="3"/><path d="M8 7V6a4 4 0 0 1 8 0v1m-7 7h6m-3-3v6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 4v15m-5-5 5 5 5-5"/></symbol>
+<symbol id="i-detail-star" viewBox="0 0 24 24"><path d="m12 3 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9Z"/></symbol>
+<symbol id="i-detail-file" viewBox="0 0 24 24"><path d="M4 8h16v12H4zM3 4h18v4H3zM9 12h6"/></symbol>
+<symbol id="i-detail-version" viewBox="0 0 24 24"><path d="M20 13 13 20 4 11V4h7z"/><circle cx="8" cy="8" r="1"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.1"/><path d="m15 15 4.2 4.2"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-12-2 14"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 4 2c-1.1.8-1.5 1.4-1.5 2.3m0 3h.01"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</svg>
+<header class="top"><div class="shell bar"><a class="brand" href="#" aria-label="CoreFetch" data-i18n-aria-label="brandName"><img class="brand-logo" src="/corefetch-icon.png" alt="" width="36" height="36"><strong data-i18n="brandName">CoreFetch</strong></a><div class="search"><svg class="glyph" aria-hidden="true"><use href="#i-search"/></svg><input id="query" type="search" dir="auto" autocomplete="off" enterkeyhint="search" aria-label="Search apps" placeholder="Search for an app…" data-i18n-aria-label="searchLabel" data-i18n-placeholder="searchPlaceholder"><button type="button" class="icon-btn" id="clearQuery" aria-label="Clear search" hidden data-i18n-aria-label="clearSearch"><svg class="glyph"><use href="#i-x"/></svg></button></div><details class="preferences" id="preferences">
+  <summary class="btn subtle preferences-toggle" aria-label="Preferences" title="Preferences" data-i18n-aria-label="preferences" data-i18n-title="preferences"><svg class="glyph" aria-hidden="true"><use href="#i-preferences"/></svg></summary>
+  <div class="preferences-panel">
+    <label for="languageSelect"><span data-i18n="languageLabel">Language</span><select id="languageSelect"><option value="en" lang="en">English</option><option value="ar" lang="ar">العربية</option><option value="zh" lang="zh-Hans">简体中文</option></select></label>
+    <label for="themeSelect"><span data-i18n="themeLabel">Appearance</span><select id="themeSelect"><option value="system" data-i18n="themeSystem">System</option><option value="light" data-i18n="themeLight">Light</option><option value="dark" data-i18n="themeDark">Dark</option></select></label>
+  </div>
+</details></div></header>
+<main class="shell">
+<section class="market-loader" id="marketLoader" aria-label="Loading apps" data-i18n-aria-label="loadingApps" role="status">
+  <div class="expressive-loader-container"><svg class="expressive-loader-shape" width="36" height="36" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 3 C29 3 33 8 37 11 C42 14 45 19 45 24 C45 30 41 34 37 37 C33 41 29 45 24 45 C18 45 14 41 11 37 C7 33 3 29 3 24 C3 18 7 14 11 11 C15 7 19 3 24 3 Z"/></svg></div>
+</section>
+<div class="state" id="marketStartupError" hidden>
+  <p role="alert" data-i18n="startupFailed">The store did not start. Reload the page to try again.</p>
+  <a class="btn primary" href="" data-i18n="reloadPage">Reload page</a>
+</div>
+<noscript><p class="state">Enable JavaScript to browse the CoreFetch catalog.</p></noscript>
+<section class="spot" id="spot" aria-roledescription="carousel" data-i18n-aria-roledescription="carousel" aria-label="Featured apps" hidden data-i18n-aria-label="featuredApps"></section>
+<section class="hero" id="heroStatic" aria-labelledby="title">
+<svg class="orbit" aria-hidden="true" viewBox="0 0 460 350">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#9ff3cc"/><stop offset="1" stop-color="#4e9b8c"/></linearGradient><pattern id="p" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#94dfbd" opacity=".35"/></pattern></defs>
+<rect width="460" height="350" fill="url(#p)"/><g fill="none" stroke="#86e8bf" opacity=".25"><ellipse cx="228" cy="177" rx="190" ry="128" transform="rotate(-19 228 177)"/><ellipse cx="228" cy="177" rx="157" ry="105" transform="rotate(28 228 177)"/><circle cx="228" cy="177" r="115"/><circle cx="228" cy="177" r="141" stroke-dasharray="3 6"/></g>
+<g stroke="url(#g)" stroke-width="1.7" stroke-linejoin="round"><path fill="#263f39" d="m229 78 100 52-100 55-101-55z"/><path fill="#21423a" d="m128 130 101 55v103l-101-54z"/><path fill="#285b4e" d="m229 185 100-55v104l-100 54z"/><path d="m175 166 96-61m-96 61v24m85 1v40m-25-8 49-25" fill="none"/></g>
+<g fill="#aff7d1"><circle cx="59" cy="209" r="5"/><circle cx="358" cy="62" r="4"/><circle cx="405" cy="224" r="5"/><circle cx="130" cy="304" r="3"/></g></svg>
+<div class="hero-copy"><div class="eyebrow" data-i18n="heroSources">Releases from GitHub, F-Droid and IzzyOnDroid</div><h1 id="title"><span data-i18n="heroHeading">Shizuku apps</span><br> <span data-i18n="heroTagline">in one place</span> </h1><p data-i18n="heroDescription">Find an app, compare editions, and download the right release from its source.</p><a href="#catalog" class="btn primary"> <span data-i18n="browseCatalog">Browse catalog</span> <svg class="glyph" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+</section>
+<nav class="qn" id="qn" aria-label="Sections" data-i18n-aria-label="sections"></nav>
+<div class="layout-deck" id="toolbar" hidden><div class="adv" id="adv" aria-labelledby="filtersTitle" hidden><div class="filter-head"><h2 id="filtersTitle" data-i18n="filterAndSort">Filter and sort</h2><button type="button" class="btn subtle" id="filtersDone" data-i18n="done">Done</button></div><div class="roles" role="group" aria-label="Shizuku dependency" id="roleFilters" data-i18n-aria-label="roleLabel">
+<button type="button" class="chip" data-role="" aria-pressed="true" data-i18n="allRoles">All dependency types</button><button type="button" class="chip" data-role="mandatory" aria-pressed="false" data-i18n="roleRequired">Required</button><button type="button" class="chip" data-role="optional" aria-pressed="false" data-i18n="roleOptional">Optional</button><button type="button" class="chip" data-role="secondary" aria-pressed="false" data-i18n="roleExtra">Extra feature</button><button type="button" class="chip" data-role="unclassified" aria-pressed="false" data-i18n="unclassified">Unclassified</button>
+</div><div class="filter-row">
+<select id="source" aria-label="Source status or app store" data-i18n-aria-label="sourceLabel"><option value="" data-i18n="allSources">All source statuses</option><option value="open_source" data-i18n="sourceOpen">Open source</option><option value="no_source_found" data-i18n="sourcePrivate">No public source</option><option value="source_available" data-i18n="sourceAvailable">Source available</option><option value="source_unverified" data-i18n="sourceUnverified">Source unverified</option><option value="google_play" data-i18n="availableOnPlay">Available on Google Play</option></select>
+<select id="publisher" aria-label="Developer verification" data-i18n-aria-label="publisherLabel"><option value="" data-i18n="allApps">All apps</option><option value="matched" data-i18n="publisherVerified">Developer verified</option></select>
+<select id="license" aria-label="License" data-i18n-aria-label="license"><option value="" data-i18n="allLicenses">All licenses</option></select>
+<select id="sort" aria-label="Sort results" data-i18n-aria-label="sortLabel"><option value="recent" data-i18n="newestFirst">Newest first</option><option value="name" data-i18n="sortByName">Name</option><option value="small" data-i18n="smallestFirst">Smallest first</option></select>
+</div><div class="filter-actions"><button class="btn subtle" id="resetFilters" type="button" hidden data-i18n="resetFilters">Clear filters</button></div></div>
+<div class="layout-controls" role="group" aria-label="Filters and layout" data-i18n-aria-label="filterAndLayout"><button class="btn subtle" id="advBtn" type="button" aria-expanded="false" aria-controls="adv" data-i18n="filter">Filter</button><div class="seg" role="group" aria-label="Layout" data-i18n-aria-label="layout"><svg width="0" height="0" aria-hidden="true" class="layout-symbol"><symbol id="i-rows" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="5" height="12" rx="1.4"/><rect x="9.5" y="6" width="5" height="12" rx="1.4"/><path d="M17 6h3a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 18h-3"/></symbol></svg><button type="button" id="vStore" aria-label="Horizontal" title="Horizontal" aria-pressed="true" data-i18n-aria-label="horizontal" data-i18n-title="horizontal"><svg class="glyph"><use href="#i-rows"/></svg></button><button type="button" id="vGrid" aria-label="Grid" title="Grid" aria-pressed="false" data-i18n-aria-label="grid" data-i18n-title="grid"><svg class="glyph"><use href="#i-grid"/></svg></button><button type="button" id="vList" aria-label="List" title="List" aria-pressed="false" data-i18n-aria-label="list" data-i18n-title="list"><svg class="glyph"><use href="#i-list"/></svg></button></div></div></div>
+<section id="catalog" aria-label="Catalog" data-i18n-aria-label="catalog">
+<div id="pendingIntro" class="pending-intro" hidden><h2 data-i18n="pendingHeading">Apps with unclassified dependencies</h2><p data-i18n="pendingDescription">Shizuku use is confirmed, but it is not yet clear whether it is required, optional, or used for an extra feature.</p></div>
+<div id="statusIntro" class="pending-intro" hidden><h2 id="statusTitle" tabindex="-1" data-i18n="categoryWaiting">Awaiting a stable release</h2><p data-i18n="waitingDescription">These listings come from developers. They are not counted in the stable catalog, and downloads are unavailable until verified.</p></div>
+<div id="betaIntro" class="beta-intro" hidden><h2 id="betaTitle" tabindex="-1" data-i18n="betaHeading">Beta releases</h2><p data-i18n="betaDescription">These builds are separate from the stable catalog and may have issues. They are not offered as updates to stable versions.</p></div>
+<section class="provider-carousel" id="providerCarousel" aria-labelledby="providerHeading" hidden>
+<div class="sh"><h2 id="providerHeading" data-i18n="providerHeading">Official Shizuku and alternatives</h2><div class="rn" role="group" aria-label="Browse alternatives" data-i18n-aria-label="providerNavigation">
+<bdi class="provider-counter" id="providerCounter" dir="ltr"></bdi>
+<button class="btn subtle" id="providerPrev" type="button" aria-label="Previous alternative" aria-controls="providerTrack" data-i18n-aria-label="previousProvider">‹</button>
+<button class="btn subtle" id="providerNext" type="button" aria-label="Next alternative" aria-controls="providerTrack" data-i18n-aria-label="nextProvider">›</button>
+<button class="btn subtle" id="providerPause" type="button" aria-label="Pause autoplay" aria-pressed="false" data-i18n-aria-label="pauseAutoplay">Ⅱ</button>
+</div></div>
+<p class="shelf-explainer" data-i18n="providerDescription">Choose a service. Check package and signature compatibility before replacing your installed version.</p>
+<button type="button" class="btn subtle provider-search-note" id="providerSearchNote" hidden></button>
+<div id="providerTrack" class="provider-track" role="region" aria-label="Shizuku and alternative cards" tabindex="0" data-i18n-aria-label="providerCards"></div>
+</section>
+<div class="result-line"><h2 class="results" id="results" aria-live="polite" tabindex="-1" hidden></h2><p class="active-filters" id="activeFilters" hidden></p></div>
+<div id="shelves"></div>
+<div class="state" id="empty" hidden><h3 id="emptyTitle" data-i18n="loadingApps">Loading apps…</h3><p id="emptyText" data-i18n="automaticCatalog">The catalog loads automatically.</p><button class="btn primary" id="emptyAction" type="button" hidden data-i18n="retry">Retry</button></div>
+<div class="grid" id="cards"></div>
+<div id="sentinel"></div><button class="btn more" type="button" id="more" hidden data-i18n="showMore">Show more</button>
+</section>
+<section class="cf-support" id="support" aria-labelledby="cfSupportTitle">
+  <div class="cf-support-head"><span class="cf-support-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></span><div>
+    <h2 id="cfSupportTitle"><span class="cf-copy-en" lang="en">Support CoreFetch</span><span class="cf-copy-ar" lang="ar">ادعم CoreFetch</span><span class="cf-copy-zh" lang="zh-Hans">支持 CoreFetch</span></h2>
+    <p><span class="cf-copy-en" lang="en">Your support helps keep the catalog free and ad-free.</span><span class="cf-copy-ar" lang="ar">بدعمك يظلّ الفهرس مجانيًا وبلا إعلانات.</span><span class="cf-copy-zh" lang="zh-Hans">你的支持让应用目录保持免费且无广告。</span></p>
+  </div></div>
+  <ul class="cf-support-links">
+    <li><a class="cf-support-link cf-support-github" href="https://github.com/sponsors/elhizazi1" rel="noreferrer"><span class="cf-support-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></span><bdi lang="en">GitHub Sponsors</bdi><svg class="cf-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a></li>
+    <li><a class="cf-support-link cf-support-kofi" href="https://ko-fi.com/elhizazi1" rel="noreferrer"><span class="cf-support-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h14v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4zM17 8h2a2.5 2.5 0 0 1 0 5h-2M6 21h12"/><path d="M10 14s-2.8-1.8-2.8-3.2A1.6 1.6 0 0 1 10 10a1.6 1.6 0 0 1 2.8.8C12.8 12.2 10 14 10 14Z" fill="currentColor" stroke="none"/></svg></span><bdi lang="en">Ko-fi</bdi><svg class="cf-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a></li>
+    <li><a class="cf-support-link cf-support-coffee" href="https://buymeacoffee.com/elhizazi1" rel="noreferrer"><span class="cf-support-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8h12l-2 12H8L6 8ZM5 8h14M8 4h8l1 4M7 11h10"/></svg></span><bdi lang="en">Buy Me a Coffee</bdi><svg class="cf-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a></li>
+    <li><a class="cf-support-link cf-support-paypal" href="https://paypal.me/Elhizazi" rel="noreferrer"><span class="cf-support-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 16H4l2-12h7c3 0 5 1.7 4.4 4.4-.6 2.8-2.6 4.1-5.5 4.1H9.4L8.3 20H6.2L7 16Zm10.7-7.2c2 .5 2.8 1.9 2.3 4.2-.5 2.5-2.4 3.7-4.8 3.7h-2.5l-.7 4.3H9"/></svg></span><bdi lang="en">PayPal</bdi><svg class="cf-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a></li>
+  </ul>
+</section>
+<footer class="foot"><span class="status" id="status" role="status" data-i18n="waitingData">Waiting for data</span><strong data-i18n="brandName">CoreFetch</strong> <span data-i18n="footerNote">· An independent catalog, not an APK host. Apps, trademarks and release files belong to their respective publishers.</span>  <nav class="cf-info-links"><a href="#usage"><span class="cf-copy-en" lang="en">How to use</span><span class="cf-copy-ar" lang="ar">طريقة الاستخدام</span><span class="cf-copy-zh" lang="zh-Hans">使用指南</span></a><a href="#about"><span class="cf-copy-en" lang="en">About</span><span class="cf-copy-ar" lang="ar">من نحن</span><span class="cf-copy-zh" lang="zh-Hans">关于</span></a><a href="#contact"><span class="cf-copy-en" lang="en">Contact</span><span class="cf-copy-ar" lang="ar">اتصل بنا</span><span class="cf-copy-zh" lang="zh-Hans">联系我们</span></a><a href="/privacy"><span class="cf-copy-en" lang="en">Privacy</span><span class="cf-copy-ar" lang="ar">الخصوصية</span><span class="cf-copy-zh" lang="zh-Hans">隐私</span></a></nav></footer>
+<div class="cf-visitor-info"><section class="cf-info-pane" id="usage" aria-labelledby="cf-info-usage-title" tabindex="-1">
+<h2 id="cf-info-usage-title"><span class="cf-copy-en" lang="en">How to use</span><span class="cf-copy-ar" lang="ar">طريقة الاستخدام</span><span class="cf-copy-zh" lang="zh-Hans">使用指南</span></h2>
+<ol class="cf-info-steps">
+<li><span class="cf-copy-en" lang="en">Find an app by name, or browse the categories and filters.</span><span class="cf-copy-ar" lang="ar">ابحث عن التطبيق باسمه، أو تصفّح التصنيفات واستخدم الفلاتر.</span><span class="cf-copy-zh" lang="zh-Hans">按名称搜索应用，或浏览分类并使用筛选功能。</span></li>
+<li><span class="cf-copy-en" lang="en">Open the details and check the source, Android requirements, and whether the app needs Shizuku.</span><span class="cf-copy-ar" lang="ar">افتح التفاصيل وراجع المصدر ومتطلبات أندرويد وما إذا كان التطبيق يحتاج إلى Shizuku.</span><span class="cf-copy-zh" lang="zh-Hans">打开详情，查看来源、Android 版本要求，以及应用是否需要 Shizuku。</span></li>
+<li><span class="cf-copy-en" lang="en">Use the publisher’s release link. Updates must match the installed app’s signing key.</span><span class="cf-copy-ar" lang="ar">نزّل النسخة من رابط إصدار الناشر. قبل التحديث، تأكّد من تطابق توقيعها مع النسخة المثبّتة.</span><span class="cf-copy-zh" lang="zh-Hans">通过发布者的发行链接下载。更新时请确认签名与已安装版本一致。</span></li>
+</ol>
+<p><span class="cf-copy-en" lang="en">CoreFetch does not host APKs. A verified listing means the developer’s metadata matches the package, not that the app has been security-audited.</span><span class="cf-copy-ar" lang="ar">CoreFetch لا يستضيف ملفات APK. شارة التوثيق تعني أن بيانات المطوّر تطابق الحزمة، ولا تعني أن التطبيق خضع لتدقيق أمني.</span><span class="cf-copy-zh" lang="zh-Hans">CoreFetch 不托管 APK。已验证标记表示开发者提供的资料与应用包匹配，并不代表应用已通过安全审计。</span></p>
+</section><section class="cf-info-pane" id="about" aria-labelledby="cf-info-about-title" tabindex="-1">
+<h2 id="cf-info-about-title"><span class="cf-copy-en" lang="en">About</span><span class="cf-copy-ar" lang="ar">من نحن</span><span class="cf-copy-zh" lang="zh-Hans">关于</span></h2>
+<div class="cf-info-about"><img src="/corefetch-icon.png" width="64" height="64" alt=""><div><h3>CoreFetch</h3>
+<p><span class="cf-copy-en" lang="en">A free, independent catalog for discovering Android apps that work with Shizuku. Find the app, see how it uses Shizuku, and reach its original release in one place.</span><span class="cf-copy-ar" lang="ar">فهرس مجاني ومستقل لاكتشاف تطبيقات أندرويد التي تعمل مع Shizuku. تجد التطبيق، وتعرف كيف يعتمد على Shizuku، وتصل إلى إصداره الأصلي من مكان واحد.</span><span class="cf-copy-zh" lang="zh-Hans">独立、免费的 Shizuku Android 应用目录。在同一个地方发现应用、了解其 Shizuku 依赖，并访问原始发行版本。</span></p>
+</div></div>
+<div class="cf-info-actions"><a href="https://github.com/elhizazi1/ShizuCoreFetch/releases/latest/download/app-release-sign.apk" class="cf-info-primary"><span class="cf-copy-en" lang="en">Download ShizuCoreFetch (APK)</span><span class="cf-copy-ar" lang="ar">تنزيل ShizuCoreFetch ‏(APK)</span><span class="cf-copy-zh" lang="zh-Hans">下载 ShizuCoreFetch（APK）</span></a><a href="https://github.com/elhizazi1/ShizuCoreFetch/releases/latest"><span class="cf-copy-en" lang="en">Release on GitHub</span><span class="cf-copy-ar" lang="ar">صفحة الإصدار على GitHub</span><span class="cf-copy-zh" lang="zh-Hans">GitHub 发行页面</span></a></div>
+<p><span class="cf-copy-en" lang="en">CoreFetch is not affiliated with the Shizuku or GitHub teams. Apps belong to their respective publishers.</span><span class="cf-copy-ar" lang="ar">CoreFetch ليس تابعًا لفريق Shizuku أو GitHub. تظلّ التطبيقات ملكًا لناشريها.</span><span class="cf-copy-zh" lang="zh-Hans">CoreFetch 与 Shizuku 或 GitHub 团队无隶属关系。应用归各自的发布者所有。</span></p>
+</section><section class="cf-info-pane" id="contact" aria-labelledby="cf-info-contact-title" tabindex="-1">
+<h2 id="cf-info-contact-title"><span class="cf-copy-en" lang="en">Contact</span><span class="cf-copy-ar" lang="ar">اتصل بنا</span><span class="cf-copy-zh" lang="zh-Hans">联系我们</span></h2>
+<p><span class="cf-copy-en" lang="en">To report a broken link, correct a listing, or ask a question about the catalog, email us. If it concerns an app, include its CoreFetch link.</span><span class="cf-copy-ar" lang="ar">للإبلاغ عن رابط معطّل أو تصحيح بيانات تطبيق أو الاستفسار عن الفهرس، راسلنا. إذا كانت الرسالة تخصّ تطبيقًا، أرفق رابط صفحته على CoreFetch.</span><span class="cf-copy-zh" lang="zh-Hans">如需报告失效链接、更正条目或询问目录相关问题，请发邮件。如果涉及某个应用，请附上它的 CoreFetch 链接。</span></p>
+<div class="cf-info-actions"><a href="mailto:info@siwane.xyz" class="cf-info-primary"><bdi>info@siwane.xyz</bdi></a></div>
+</section></div>
+<p id="previewFailure" class="state" role="status" hidden>To preview, serve the publication directory containing the page and catalog.</p>
+<p id="localeFailure" class="state" role="alert" hidden>The market language could not be loaded. Reload the page.</p>
+</main>
+<script type="application/json" id="cfPendingData"></script>
+
+</body>
+</html>
