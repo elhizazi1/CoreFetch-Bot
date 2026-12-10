@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T10:46:29.179484+00:00",
+  "generatedAt": "2026-12-10T11:04:21.804031+00:00",
   "apps": [
     {
       "name": "ADB Captain",
@@ -4299,25 +4299,25 @@
       "name": "深渊工具 · Abyss Tools",
       "shortDescription": "液态玻璃 M3 · 大内置化（只剩三个引擎级插件）· 隐私与管控四面板 · 组件银河四桌面组件 · 补丁热更新 · Android 15 / 16 适配",
       "longDescription": "液态玻璃 M3 · 大内置化（只剩三个引擎级插件）· 隐私与管控四面板 · 组件银河四桌面组件 · 补丁热更新 · Android 15 / 16 适配\n\n深渊工具是一个 **「主壳轻、能力重」** 的 Android 超级工具箱框架：把系统级的执行、伪装、隔离、审计能力做成**可断言、可回滚的真实功能页**，而不是一堆入口卡片。\n\n28 个工具 · 10 个分类（`ToolCatalog` 是导航页唯一数据底座）：\n\n┌────────────────────────────────────────────┐\n\n│  首启新手引导（v0.8.5 七步）                  │  免责声明 → 认识 Shizuku（变体） →\n\n│  完成前不进主界面                             │  启动授权 → 安装未知应用 → 可选权限 → 功能导览\n\n├────────────────────────────────────────────┤\n\n│  仪表盘 Dashboard                           │  状态总览 · 补丁更新卡（液态玻璃）\n\n│  ────────────────────────────────────────  │\n\n│  功能 Features（工具分类目录）                │  引擎级插件由「插件」独立 tab 承载\n\n│    ┌ 系统工具 / 终端与脚本 / 沙箱与多开       │\n\n│    ├ 伪装与隐私（四件套已内置） / 媒体 / 自动化│",
-      "changelog": "- fix(ui): M3E U2③ 缺陷收口 —— NavigationSuiteScaffold 容器透明化，中/宽屏背景平面恢复可见 (#186)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
+      "changelog": "- feat(ui): N-ANIM-001 过渡动画体系 —— TAB 横向全景平移 + 功能卡圆形揭示 (#227)\n- 本版随主干合并自动发布：变更要点由提交历史抽取（tools/gen_release_note.py）\n- 通道 stable · 清单 detached 签名（N-SEC-001）· APK 发布者指纹门禁（fail-closed）",
       "package": "com.abyss.tools",
       "repository": "abyss-tool/Abyss-Tools",
       "sourceType": "source_available",
       "license": "NOASSERTION",
       "shizukuRole": "optional",
-      "releaseTag": "v0.11.65",
-      "version": "0.11.65",
-      "versionName": "0.11.65",
-      "publishedAt": "2026-12-08T16:43:41Z",
-      "versionCode": "139",
+      "releaseTag": "v0.12.6",
+      "version": "0.12.6",
+      "versionName": "0.12.6",
+      "publishedAt": "2026-12-10T10:56:08Z",
+      "versionCode": "175",
       "icon": "https://raw.githubusercontent.com/abyss-tool/Abyss-Tools/1c9ffda9ae4370651a31271e0315fa75f5e7bf0e/core/designsystem/src/main/res/drawable/ic_launcher_foreground.png",
-      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools/releases/tag/v0.11.65",
+      "releaseUrl": "https://github.com/abyss-tool/Abyss-Tools/releases/tag/v0.12.6",
       "embeddedIcon": "data:image/webp;base64,UklGRmIcAABXRUJQVlA4IFYcAACwVQCdASqAAIAAPjkUiEMiISEZ/f7UIAOEtQBl0RWgL5JVe/zu+PmV7fM5P+V9R3mCfqj5yvqo/cr1Dftf+yHvJ/6/9o/ct/gPUG/tv+99bP1Gv3S9gny2P21+Dv+4f8b9wfgI/Yz/3dYBnTf2X8WvM38S+Q/rX9l/X/+x//H/Q/CNjD6K/5n0F/i/13+2f3X9ov8F+3PxZ/ifyv80/fl/H/lz8AX4h/J/65/Wf2b/t37d+3Ts0Kyf5L8ufgC9aPmf+V/tX+M/2n+T/az2Rv5v8sfcT6y/8b8sfoA/kf8z/xH9x/df+8//X6T/z3gRfaf9R7AH8r/qv+m/vv+R/5v+d///2sfwH/F/v/+V/73/A9nf5p/aP9v/iP8t/4P8////wE/kX8+/zf9w/yX/S/wv/+/8X3Of/f22/td7JH63/8j89P/+8l0/9Rr9HCNc/WEYJJtfQitd37MLi6BXKJ0/StLdxWWSPeJ7s+UI1WSuWV/DYkpCV+m4pmJ/XIsFjva7shSKkhLZf1EbSSE+lP+OV28BBvN8YskPwYfGkN7ewX7BoAq7iiySbUCXa9f9JQInavmNNGSKGK6XWfLqChhXSp9JutlwX5i6ifrIaCzM2EELECbvjdY9+VoxJnnmEBUJBL7AZuUthoiMctwDxltPJnUe48JOEBwmB+AeXKXGfCNp5fzIzXs+CQWLrL9FNJESBpVb0KMnRcf4St0ltqngcH1Qz86FiVISVvrGz9FW+CQrdgABHJxN3mdnjlj2vTZCgPd+zCJJM5L/Q/wNJJQ6lU8nkIcRD+WfrHSBi/3sIGWSJSqZhLAcDFnQYwtjYNQ7W9B/QhwhYx6veIoAqHcOj9oF8i+x8jTMI8k+fV5404OhO61xUXm0+hgXMH5uUr5EQt0nOhbh1gAdMCTNIW+w8VW7qNAAAP7/PVgc2QlUos2W/h+4wdmcaniENajYdP/lFdZZnwQWcYuvhDleIDz8TC29TjOKgrK8pNDtJ1IE/yb8XBmi1oaGwsrnTTHoGur0oP6BYxLwm6fIlD9e23wJyzURgfqRXkPOaxJ0yPgBY/DFIBwgA6WXCe00CzK5ydrc8zuCVuMxf4iWLdZNvMWleciPd+M+SFmVG5FJXt6HlWsYS0Wa1dMgfCBN12OsXTEliswSz+G+f6NYUo0RO9xE4/Qq/Wp/cNX9SOHnYbS21vg6eklCOhmorVxtLwrOUx1Fx72BgIzuOVbnhCaOcKOJnLPa/kcZB6vrufZii++JuoTyJf400dy8qVjhBlniJduSlb/ievt2yaI6hB90TEzvEU6SU/LZ/k3HpNDbmB6iR7ayBaVnKVejmIueX/A8Oe8iaog40z2tQiM0yvK3LyIVowk1WhsN4rNFmjo5+6z4tnvPclrc2bVN5ZRveFXH7bfwjB5f9n8i7St4h8UQsJsvlUdH1wWtILQg25fijevX2MAtdfeZd6XRUC97lnsry2k6RGh/CRg6qsIpfoCdEzWqVUTpe3Qgdu+a15qixHAdi+YXiReWfr6BZKfWgEFI0rkuMUbud+Egx4+i0abP6FXGck0o9H/c4Qx97FglfSk9MwpCL7oHv9hLHp+sOJghsg28jnaNri/yFDafYNJP1RzIFSYjJs2Sk+P7thq0o6GpjoTff2LoL2F1G1d3basf+6AqlWrlu95vJZdBAfbatWTz8ucLgctQ7tLyp9I/3wATdWoRftJuzWe9HYxqlpoREuHECM6eRZwDGs9ygSUC/64pO/Vj61A+k0bho9G4lurZ2pU4eLC5PjPPrQmXay1eZqiuI7FlChJt7rGsAiYy50rnxyEdV310cqv6+F0iAXHcAO3cUrneTQMN6/J8MUqtHh47GafwSKs9mP1NqqALYctOszzE4O38db4vNtRPGKjjeqVcBMkMn/kz41xkxVWjghbXOwE6rC7qc2n8f8m878bxWe/KfLWKCHBAILvBO64j1BuWj/LdFu0jsx8hvU/PEPw3u2TiRI6/akOH9cJa6BkAXhlXtOzcGIEfUIGTSYTqx4DTzrV4QxuNRyaLR5d0OHWWQ6f3oju5MfIb8Vuq27QecLBvToE0TnDyR32a+A7nRkN00s/f90AAHTqePzAFoRCU2ceti0NTX3R2Wy5uTX7h+7L7Mwgld+PRRPiHnt2jtMxdNQDG22dAt9UFDtIdq5Opb0EawaY1v2fBqUNIjjvqpBX4X3iRfb4rqybzMMBKfjZDrc7EQ6sYmFhmmrsfCCkI+xVbhiavtm0nv5ue+7TColQpkaRnxkE5LJ8yq5OpGEQQzAj1zK5soAh9UgDN08zdfq3AF938v23IWZLrtP4obzD33ScY5kEoIyuos31eVkdtnx8DTBZfeFZkR6MNk6IsmVFpFbCw2ay3JaBaFjpJavHR/Qq4u2lVzMxodnqMJW3VlXQDKWpROmUvgPEQfQWLXYG4CX6X8JGFyBo9sDI+G8wxmqIjoPmPsmqd7nqnI2U2p4wyJRGAT5C976hksMTWXvse+E1uI9tzsLFMe0tMjb0PbJENftBeFpAhKkFEZCCp4Mpn5PF8lhFZ0tAlrAU5vLNyXI3zJdkeZlhb6gExsFAf5gROlTTbe4Do20NDhpjnd0RnlGpp0sHWqH0wvPfV3CQwhiOI/1lsq8O4TMT4ZrGL+QNTl3lYsiKcqDPKUhUNY278TC4u72fUV3bN3dYwXzpxp6J2FexXgXQTBaCdHccFBPBakO/IZi64w6Z6zD6tr3v4QY8QIydsEzhAWGT+AM1FeHVmezoKdJrkcETTyDXVvuy0LWtIXFd8AqmiIppBseP568iU57BJy+o/0H0/80z2bArrLKP1F+Fc1qndRB/QxT2vPxGAJC0D5WMfARE011fTGV2/GcoiiAYt8b5kC4KiEV2z7CHMv2mI2WITI6uKsEF+OWOiS7RXGJT6hW3hjgHl4wPSblhtHMCwksmm1VdxOFHh4z8Nr58Vx0AWetVYSRiiP6TsBNSI0edgdW9lhC1o7A1XYEHFgvTEn8eMIO+ZtzK2m0ysoyWj11lMWXO8gYBAK9Zh2s6Cs8US6c63d8wol31z3G8JT1qvpj6kneba4ynBoFzjtez6BXLfa+b+FgbsxWfruzRVTqtKY9cHt+bgzHffcpyH+aPAS47vRQIui3YMcjDL5CSCo5YTxRLLuxwWs/ASrSYqae8CZ2MHygVaXueibBhBcKP3qZH/Uip6W6YyyiY+RyO4Vt1gSCjRpVnMeVFDfFYY+nCCt2NdhvzrO2C3mRmMXszQEoPlT0WRWj0/5DXsdjAU7IB39jM0NJz1OXDHgYsaVF5JKFdyITzQ3DXnN/YlpwkYOlqy5QRsYDS55WCUqzPhBBGWWgJ/w7u2Q8eyNQc2m2eItrLMOSlk2zriTLd9QTWtvbD5t14ubw9PQ/+dr6qF03MAPsMcGFp1xn59G4545WyJdUvSE7OP/RuRgyTjg/5zotTer8cryudssPuHc6160G6GYimtkNjxRdI8RYQCCgwVcUAoemYKVg9RHONLu/kK8T6efvp1omCUhCQeo5R1airnl5p9wxSn+MQg1xKg9pnunblu73Q9UHVp2xR/ygNd906nZWvGZ3uEVuzetNapLvdScujyjnQZIKUUK7KeOEj02rPYifMzr+edM/PC8GfI/11MKn9Zm6BvPhOz2rkgHEdoM5RG6UCVvklmG0TUh4Nd7X63C8Pwclo2V9HBNnPEEfnnF4OUrUUB/hdtg/gqYycoiPKqAZrs1fwvtKb4f/+7bYv0GrN1zEtVs/Oo4ZLLyfV8T6Tqq+Cy1FMl1fw0RH0Oxqvti+usCwKnB0UBLz79RC5pbQh+gDKX/OSGyLGvgvYx/1rVBzAodnmWKSQgwsUh6urlFRMczavS2c1mV+M6gALUbptpVNdL/Ai1n0jOJgwyQE2hFLe2UsbJOkiAdnYkOaV2/pghQkME4TnKZ1sJmCR6pcpuf5TZT48VcB50o+qaVczXhhWmGi2xstdn2lrrD36LgIS2mVeD5KYYZo0FoRAGCZLoTjJAy4PoMDLW42Wnb5I0/DIuy0Ile+RfVGYtAMqHBfSVHZ3R+M2eIA2WmX92qgCcsPyBPdwtwf/Id3sYpfPM24D0EnULB1G5avxJ4BJEm9s9AOkXFUlyodB7svmv5qVtBkLXy6j7sECFBsO0FLk3m0UIVWHFZ1Fm4ViFrWtwyVr5ZEE1f0A2u/+VcosVF4Z353ou8V4fSroprfqaYjSxzInFVUNFrESnWkm3/yx7fc0ZYno+cUrDNzdWu7pMpiEyDAgllb9otG9H4Jbtn/TzF0Yg1RM2CcFb6dq58MG0syXnduTKAuqo0cc72ofXeqtW1d1pvv2AF7ccJuIJgBtzXTZSRjBDwAXtgRtdIZI7mDEDhQmufbtEJmXsrgD/x5Zjbm1QA21AGYlzkKxiHtPmF4FwM/cH37QUHanRiGnwZ9HDOP7TFQ05/hMrA29leY+N91Z7loIZo2kyMFM+4433doU/Hyeh9WkJGqUCcKCf4yYyoK9++yBgwQ7lX7tNFvluOQ3YiJp9/NS8l/nmw79171fyDjlFWvsgJmoecD7MkUeqKGN14ZKUUydpBEKUvFjhk8VQxumL9jY7r9cv6sAxda90Ep4wckgRZ/NV4X4IxPuRsbIKF9LDeFVMEkZVmQa7mTAJ5bdgZVZyfhpDoTRa7gxje6m44Yd41n9IDJdtkoEj6SiAP+P78wR2wYY94uTYmc5NqpnwB/ObEj9pbf5I40NXP2vgjz4oX625aUwg0lLCfOTZLwnKlx711lGjVrkVmqQvXJ8b0d9hp0GAqLSSK8aUFTIfu/RR9Oud+1YAlnEeRTx6wJziDBRaF6odElZ4AqDXVlL8qGcsfVj0/LfFBh2ovFE4kWSj9JPmwcStP3BSfqtigTAni+ziSuEFZ/vCqd3/eXv2AlcnzhtKiYKoqzny88ljChDA8K6RXysheff+tkFaEmmPq3TViSAQDR5I7TuUiq+zizJGFvv0N+cK/VD7YWwjaTU9j3545lzK/1esdn0y9x3BZTIPBRq/O/y5kooMMVOOBcUP85Y+L43t6POzVNkmVxCIkjk2uKfzmPo2WzSSmsuAAB4+vaYFJ75ZqLQGCe/oU1+yPqbYIEvSaDpMh6SpqiPobOOzP6p4KqGJCGHn4YtDSs4gcmY/MLSwK1/l7BeknArcMh2rvNjjP8yp7EZFdWqih6qFo7vKtQegEf+c1r5ssiasnh0B7a+CwIsKGEFE5o4gDzcMuNFvekX9+l4Hr3crHnY3ikvW7/Q3gtX9mU3U8aZOic/76daBlpls++GHmumInAb0Pmy3ddMnGZZ52FMGFUfhF68aUg1vMfm8Ez9KlR3Y6NH5yXIeTyfmWgwSVoI+ZDHaOHpeTdBSbEL0wgLFNhqajJPapehUf+0dQYyDg4P1xZrRdS3iNQZ8ailETS75Mti0BZijw9odRNiaeze2mJ2ov3pGYIOA7O+1ucfCOmf+h2y8YRgQp7dObMZ460AqwhMrph0SG+ZYnyMwU3ia+luMp8VMbh69jArrMmoAB3zYagEZMFgWlzLUjTf44cr8TZhgTIt7a7B1PGTObrKKVkNKfptiHctRE2d2GahELaPeXIQiioqsBSSKT0hxLjT00qPgttVdkw+sXU0mXYIVbyK/ElB3uswte3dKg4PqBWb73sr1yUJZtNyYCvP+S34VWJhlobiFCPCvWdQnAAwjEoUrLptbhIfuigD0q2W4WeK8ISkpRqWSR8v9yfnhAwevChbE0RRvjHDyiFYUU8yDj/i+cpHleRnuFglokhSSFToGYlIl8flqO8Hue5q/mXX9woJl+QfDVd3dv8uK4aBMo91bh3NkT9Ar3YXFAQthBLfvLB++MtASpP81e/ecFxHIw1tffjYXNSJ8Ojf+dKT0a2qv8dBKIlnh8/jLiQ4QY2UFx2CYdY3dYIE7Q8rmQb9FHbwUczNru+oZGeJSS2jOPMFkLMj4qthZwI7QA1lwopkeE2JC0cMiSez7SQzLkNtbDi7K7dldXxAlYzPGyPG+PE2Q0XvKJAZBJEoAqlGWyfFy/+E8lWInztwQMMpoFa1cnSl3lGVc9FjuQ2ygnUVdXXMPhRzz7gCAf72ieyFuC8qN1ofbdDB3OiYtJEMzO+3gUq2GLhgg83AJjnbxOHAy4fvETWToOG5/rsND4AV6f+tIqq1Ro6B4cE62bZYLnZT/iFH8h/0tbvHb9jAOo9mVP+Fw85n5Nn+hmP3STKuFnOIUs2HHteDugeIjhYWFCT/OLc0bgvzRpNOCAG/PAldCQ4kD8FLcIa4+azzKcrl5RAW1jsYBd/rxIKd7NdrLhSvzC0m5n9d08Z9ZS8vWe809Tet8Qeosr/EQyRYkv/yyER8sGmIDmW8r9OEjNzfuadoL3lsAtJdJn7ssD9xuyDnvpHbOo0PuZt8+lGJviqXjwrQBfKh20VOSN8bsBmXe0L7vxp0Naf+3QNmQA+zJ8xXwAE2+2z+671P/tK8dbnoxoWSP0+iS+7GZ9sMCnY6PS/NO2+rQdTvloAjVNncXziixWJ/nhk2iuuImWLb4MxffD3LW+M/A63xUa1zP0yKO6UehvN0Ehoz40qd3d22MpAO+UbQnTRan2hAQ+i8/KQc3ScnA1gYxxuONYmBqOmx0XvFfSTlfakJJIaz/+BjbK/01aBtE0IU9NLaqWfhtXoch5T1eMnguvJWVcqTny+cx2JN8UaNP+onjdL9//C3YoVMF6Vg09hxb8a4RyhgvWYi9H0ZBQSSYnnI/gYR+ZUSljIeoNrN7OtKGWSksecwh5z9oBFctEccdjic99s6CUttC4rHHzI0apFSMLRQzqAfglyGgzfTrdYOnjpZzabZf8Y690ABV3k7H+0xLBNCnyFSeL5YYYpyqvNEMozwyc+xDRxH5OlGFBGmt953KKRYHYPGmGWM43hHXHLh/sxKkEmARv4jgUolCAGd0RqQC/hSDs5OgLlI8Ua7y2GjPW7V7j08uJe3c3dZuXguUzGegFq2tQiRGt6m6htsPch4/t3Gh6FuVOHTu0+FpmwnwCB4yhJp0u9jfwikBTmAPdztYvzgR9YI7NKV/wZ9xFf7Fhi2iJSJVzarxGHE2FtFKlrTmwMB4mXkLgkdocBG+/YzopATAowLDlCOhRejNh5WID5I0cDl+ZKSCpkHPz6WiVzJwpARqGYCn+GXIGMHlR5//lrJSqnfLnDzftCgpT1c21e5qU35mWcPMQRNdbaSh2wQeFpzEVcYYjCd3q0oHaEalZzuPDkBHCorOUsdfOdOkX/Rmf30b+r/gVYGxMQjUA/l5gwTLhyzZkxoHvPRqV/D9KLTws0jZw5qEwxW4E9NFNT2ccMXophj7jUR1wwHcmTH5QN26/eLJOC1jQMoyW29xJs9OG4BczCX4eLHjbIksWBDEo/c3hDo1iTUBmkeJR9Da4vDuIUBJ8PIUr3pien6gCvVWag15shs3a++PjJccDMJBV3NBWDZyUqzv68pRJFXOUVH9iIbEuXxutIYNiSsc+NqNTwRWBDu2npmLpcSb2z/bkMWSrwz3nFsd72Z3Ytja4rE1XHHDkJS2xPapc/k/9V3FcBIkSOCWilCuYuRxszHEkQ2XjBi1n1cCB74Oz2lI1wETyZgiCg5DqOpwI43FlcOH+9TaTVh24kIBSQ3BKjPDje0hOal3/uET8rLzPulAbUAN5ugFZ1QT91nxmFs93CmuKwcBnWqhHORJbYon4tDBYZMHbjKwtS9WEJZY5WDjmyB03xVaN/ntpv7grfaXAo2QM/rx8l6Sd094LHKy1gleLzuahY29f4d/5fuAKYS0pKlHxsiCG7LKenKV55p6GaOYWxIYhuIvHmkhSopBLbkJjkz7WL4AjzoavfN//H81BwTgRBpGneDQX364E3bsLWvTBS+g28hj2Fr1YNJUbsNuauiQoirGptTwNZuoCtGHkl1d/Cn/Cl0bovicHPc72uDfO5p/zUxh5abl3ewTm+oX1b2bb1/jy1918DyjbQkM9JvgjF9hPTOy6lZstnK2uBl8XjqfWRkjRoYOJ028PgAkziuhwjvBtmTGtx5CJQwIV3pFsocskSSzXjdYGjDljI93Bh5+Cb/SZloogGNWAS3n9X2Qxz7R2fzwl7o0l03+mM7O0eZ9nOYbkmOjFR/eUH3uvifhTJieNhejna8K4EjruDkwVzjxbbYxg3l1NJKvCUhiBYtyvD9ry963igjdP+RbywhuZajcI7PvNRxzWcDX8KFrc/NuO5Ydzd3gikcQEoi/PBgkXa2BEop4U9gJhQcI2atBSb9RotGtWeVioQE3b3BM9SNxtutFDyIKtg5yDBokbFC1+GP4VtFGV2Q2ZVZubWA8A/9aVkfUUyC1okANXQpai4ReTP09o7V2OWsmTcH/mqgMBKOcMdjO1fNKxgTp55pahHW/A1ksvk+unxndWbBs/ma+IBazDa7N6i2H5Wq1fZyBWd4mDzO9uM224FPBcCsvtfUGNJEU5HDqSz3Tc5VDsRNi6YtIfhISM9RpK179JsQ8mgYHRgAOpMCRQYMw4lblQaeEk3hIetsNvWvy0QHDeAUtOxBKo9yyZR7v1xMgA02Aur6nn3TptWslTJOdxOnm3CVcsnAEHXOFHATEOgdYwBiBd/X8GJSOS4xsZ03HkBi1S8MHqdmS7+QefRZZFvFQ4GbpMNuj8pzd2449zGykUiKUAEFkJ5mujK4IodxIYMYpUluvJkyc2azn49Ucl0udkG/eoktmROGiXPozml0TPmQ1Y4gRb+xz3u9KWg1DbhQ9oPtdD5UY1w8s1DUuDXqcQPUTySucVnsos3vXdDzu76/o4S/EmDExm418rJvSJR9/lcsejKOGs+bx8N9nGLeJnvSNSmwqJ1DDe2lJSr4HK7pT82oUH0vSyCYFNHxHk3p480VdaK2ldinEIR5zHOJQTHS+8GCJPD2aXgER3e0+4G1M41R48iAUVPqtwPNNgudHz6mJ1ElXwkYclk30TfyrBk8A6HqPVz7kWLKJKsdFtSsrzVYtL2wsm+NxhOkV0QrAvpUB7EAEn1hXRXCZGZWJtPiYCRrXgOrhhzVbEPSbfl1YxmhGygJsbLXiVQxGC6k/bOoJdhnamTtTlO4co2ZGmP2b+hURZ7uJ28GuHSUB4bkwY3QMXkGmbe5O85q8AFKPjhg2yGpjUnBKPBnTliJnqR6+F62WJWRdeSsLwe09EQfYNmcTjbi7r+nqr5tHNujMHZz0Am7uhxrDP/D+8t4H3sVqipJYYR8xF0gTBGWGQLBmexpWxt+H1ziDvVykDl9+ehiXdv7wbQcRk2QA/HX03WEqz8iAyaiR0RK+dMwWZBVborx719uE3WBcOuIovWEeVkqteJJUx12WXEqD4M7t+uv8u/DWklwB83Ff9Kp7KGuWoRGgJ9Pggk1ZrpHkeWaEF7oXqN7J269zCYFHOAwsft8Kq58B6vo2lqQ3nPF3gLLFUd3HWhLQY8YF2jwB3tHf6bL4m1VLqya66KnI+CgSv03ccgVIP6/C2l2iSMBgSIjEib52sW0lX+aG31pY6DCs/atfIt7fqCZAsG5jIqo6nyUP9KQHbX6s/5iQo+/gkjBxbY6L638UHkvtAS8BemUXSOMdhfoZ036dmQAARZRy5M4YE4gr7mNTPSxnZNaQG14GJmYAAAA=",
       "githubStars": 2,
       "apk": {
-        "name": "abyss-tools-v0.11.65.apk",
-        "size": 18011583,
-        "download": "https://github.com/abyss-tool/Abyss-Tools/releases/download/v0.11.65/abyss-tools-v0.11.65.apk",
+        "name": "abyss-tools-v0.12.6.apk",
+        "size": 21525243,
+        "download": "https://github.com/abyss-tool/Abyss-Tools/releases/download/v0.12.6/abyss-tools-v0.12.6.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -4374,7 +4374,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 28,
-        "downloadCount": 3,
+        "downloadCount": 0,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "760378214488d6207978ba1e37e6dc82abc2de72c9f6c67d9b4495158a99b769"
@@ -12047,24 +12047,24 @@
       "name": "DeX Advanced",
       "shortDescription": "You **do not need root** to use DeX Advanced. Instead, privileged system actions run through **Shizuku**.",
       "longDescription": "You **do not need root** to use DeX Advanced. Instead, privileged system actions run through **Shizuku**.\n\n1. Install **Shizuku** (v13 or later) from [shizuku.rikka.app/download](https://shizuku.rikka.app/download).\n\n2. Enable **Developer options** on your phone and turn on **Wireless debugging** (or use USB debugging from a PC).\n\n3. Open Shizuku and choose **Start via Wireless debugging** (or start it via `adb`) so Shizuku runs as **ADB shell (UID 2000)**. See the [Shizuku setup guide](https://shizuku.rikka.app/guide/setup/).\n\n4. Open **DeX Advanced** → go to **Settings → Shizuku → Manage Shizuku access** → tap **Allow**.\n\n5. *(Recommended on One UI)* Set battery usage to **Unrestricted** for both **Shizuku** and **DeX Advanced** so One UI does not kill background services when the phone screen turns off.\n\nBased on test logs and documentation in this repository:\n\nOpen the project from the repository root. To publish a new release, bump both `versionCode` and `versionName` in `app/build.gradle.kts`, then commit and push to `main`. The **Publish DeX Advanced APK** workflow runs unit tests and Android Lint, builds the release APK, verifies the signing certificate, and publishes the APK to [GitHub Releases](https://github.com/bjendaik/DexAdvanced/releases) using `versionName` as the tag. If the tag already has a release, the workflow only runs build and checks.\n\nRun the one-time setup below using the GitHub CLI (signed in with permission to manage repository Actions secrets). Use the same keystore that signed earlier DeX Advanced releases so updates can install over existing builds, and point the last argument to the folder containing the two Samsung S Pen SDK JARs:\n\nbash scripts/configure-github-release.sh bjendaik/DexAdvanced /path/to/signing.keystore /path/to/spen/libs\n\nOnce configured, you can also trigger **Actions → Publish DeX Advanced APK → Run workflow** on the default branch to rebuild the current version. Keystore and Samsung SDK files are loaded from GitHub Actions secrets during CI builds.\n\nInside the app, go to **Settings → Software update** to view release notes and download newer versions directly from GitHub Releases, then tap **Install** to launch the Android package installer. Release notes shown in-app and on GitHub Releases are read from `app/src/main/res/raw/release_notes.txt` (Vietnamese) and `app/src/main/res/raw-en/release_notes.txt` (English), with `versionName` on the first line followed by the changelog.",
-      "changelog": "## Tiếng Việt\n\n- Hỗ trợ bật High Refresh cho Samsung DeX trên tất cả thiết bị Samsung và mọi màn hình gắn dây (kể cả máy chạy Snapdragon lẫn Exynos, Android 13 / One UI 5.1 trở lên) với cơ chế tự chuyển fallback sang Samsung Binder, Legacy Provider hoặc Phone Panel Pacing khi phần cứng/cáp không mở khóa trực tiếp chế độ màn hình ngoài.\n- Nhận diện và đồng bộ chính xác trạng thái High Refresh khi được bật từ bên ngoài (ví dụ Good Lock MultiStar), tách bạch dòng trạng thái `High Refresh`, `Backend`, `Khả năng`, và `Nguồn nhịp` cùng hộp thoại xác nhận khi tắt cấu hình bên ngoài.\n- Cải thiện Scale DeX: giữ nguyên mức DPI đang chọn khi thay đổi độ phân giải, bổ sung các mức DPI cao lên tới 640 DPI cho màn hình 2K/4K, và hiển thị đầy đủ `%` cho mọi mức DPI (kể cả DPI tùy chỉnh).\n- Bổ sung chú thích nổi (hover tooltip) có độ trễ 1 giây trên toàn bộ các module (Tổng quan, Màn hình, Bảo vệ pin, PhoneMirror, DeX Web, S Pen Air Mouse, Cài đặt) không chặn thao tác bấm/kéo, kèm công tắc bật/tắt trong Cài đặt.\n- Đồng bộ đầy đủ bản dịch Tiếng Việt & English cho các thông báo dịch vụ và giao diện.\n\n## English\n\n- Enable DeX High Refresh across all Samsung devices and wired external displays (including Snapdragon and Exynos, Android 13 / One UI 5.1+), with automatic fallback to Samsung Binder, Legacy Provider, or Phone Panel Pacing when direct external monitor unlock is unsupported.\n- Detect and synchronize externally enabled High Refresh states (such as Good Lock MultiStar), split `High Refresh`, `Backend`, `Capability`, and `Pacing source` status lines, and confirm before turning off external configurations.\n- Improve DeX Scale: preserve the selected DPI when changing resolution, add higher DPI presets up to 640 DPI for 2K/4K monitors, and display `%` consistently for custom DPI entries.\n- Add non-blocking hover tooltips with a 1-second delay across all modules (Overview, Display, Battery Protection, PhoneMirror, DeX Web, S Pen Air Mouse, Settings), plus a Settings toggle to enable or disable them.\n- Complete Vietnamese and English localization across service diagnostics and UI screens.",
+      "changelog": "## Tiếng Việt\n\n- Đa màn hình kết nối thêm màn hình DeX qua Miracast trên thiết bị được hỗ trợ. Tìm kiếm tự bật Wi-Fi khi cần, hiển thị tiến độ và giữ kết quả cho đến lượt dò tiếp theo.\n- Dùng lại các màn hình đã kết nối từ danh sách lưu. Kéo để sắp xếp màn hình và đổi hướng di chuột. Bố cục tự làm mới khi kết nối và khôi phục vị trí đã lưu khi kết nối lại.\n- Miracast và Wireless DeX nội bộ dùng chung một phiên Wireless Display. Màn hình ảo DeX Web có thể chạy cùng Miracast. Ứng dụng thử kết nối lại màn hình có dây nếu mất hình khi ngắt phiên không dây.\n- Mục Màn hình dùng chung bộ chọn cho màn hình điện thoại, có dây và các màn hình DeX Web đang chạy. Điện thoại dùng độ phân giải và tần số do Samsung công bố. Màn hình ảo chỉnh được độ phân giải và tỷ lệ, còn thông số của Wireless DeX nội bộ được hiển thị để xem.\n- Tổng quan có thẻ PhoneMirror và Đa màn hình, cùng các nút thiết lập và cấp quyền Shizuku. Thanh điều hướng dưới có thể vuốt ngang trên màn hình nhỏ.\n- Cài đặt có Báo cáo lỗi để xem lỗi ứng dụng phát hiện trên máy, lần ứng dụng bị văng gần nhất và mở bản nháp issue GitHub.\n- Bổ sung chú thích khi rê chuột và cập nhật các thông báo tiếng Việt, tiếng Anh.\n\n## English\n\n- Multi Monitor adds a DeX screen over Miracast on supported devices. Search turns on Wi-Fi when needed, shows progress, and keeps results visible until the next search.\n- Reconnect to saved receivers from the connection history. Drag displays to arrange pointer movement. The app refreshes the layout on connection and restores saved positions on reconnect.\n- Miracast and Internal Wireless DeX share one Wireless Display session. DeX Web's virtual display can run alongside Miracast. The app attempts to reconnect the wired display if it goes blank when a wireless session ends.\n- Display uses one picker for the phone, wired screens, and active DeX Web displays. Phone resolution and refresh rate come from Samsung. Virtual displays support resolution and aspect ratio controls. Internal Wireless DeX shows the negotiated values.\n- Overview adds PhoneMirror and Multi Monitor cards and Shizuku setup and permission buttons. The bottom navigation scrolls horizontally on compact screens.\n- Report a bug in Settings shows on-device findings and the last recorded app crash and can open a draft GitHub issue.\n- Added hover tooltips and updated English and Vietnamese status messages.",
       "package": "com.dexadvanced.app",
       "repository": "bjendaik/DexAdvanced",
       "sourceType": "source_available",
       "license": null,
       "shizukuRole": "mandatory",
-      "releaseTag": "0.4.27",
-      "version": "0.4.27",
-      "versionName": "0.4.27",
-      "publishedAt": "2026-12-07T17:51:57Z",
-      "versionCode": "61",
-      "releaseUrl": "https://github.com/bjendaik/DexAdvanced/releases/tag/0.4.27",
+      "releaseTag": "0.4.28",
+      "version": "0.4.28",
+      "versionName": "0.4.28",
+      "publishedAt": "2026-12-09T16:09:12Z",
+      "versionCode": "102",
+      "releaseUrl": "https://github.com/bjendaik/DexAdvanced/releases/tag/0.4.28",
       "embeddedIcon": "data:image/webp;base64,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",
       "githubStars": 0,
       "apk": {
-        "name": "DeX-Advanced-0.4.27.apk",
-        "size": 24795592,
-        "download": "https://github.com/bjendaik/DexAdvanced/releases/download/0.4.27/DeX-Advanced-0.4.27.apk",
+        "name": "DeX-Advanced-0.4.28.apk",
+        "size": 25139712,
+        "download": "https://github.com/bjendaik/DexAdvanced/releases/download/0.4.28/DeX-Advanced-0.4.28.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -12121,7 +12121,7 @@
         ],
         "minSdkVersion": 31,
         "targetSdkVersion": 35,
-        "downloadCount": 17,
+        "downloadCount": 28,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "a4be9f70d0deb65f9c732b2811a3e56a21d9eab29085e72c3fa3c146f04ad461"
@@ -23048,25 +23048,25 @@
       "name": "MetroWin Launcher",
       "shortDescription": "The Windows Phone Start screen, on Android.",
       "longDescription": "The Windows Phone Start screen, on Android.\n\nFlat live tiles that flip with real content, an alphabetical app list, an Action Center, and a Metro lock screen.\n\nFree software. No ads, no analytics, no Google services required.\n\n`MetroWinLauncher-26.11.4S.apk`, for Android 8.0 (API 26) or newer.\n\n1. Download the APK on your phone.\n\n2. Open it. When Android asks, allow your browser or file manager to install unknown apps.\n\n3. Press Home and choose **MetroWin Launcher** as the Home app. The first start shows a short tour, and every permission is optional.\n\nThe APK is signed with this certificate (SHA-256):\n\nB5:E0:52:EB:C5:48:EF:A1:C5:71:6B:85:E0:D2:0F:FC:BC:D3:0E:31:C6:76:1E:BC:C2:34:A9:DD:E7:DF:0C:61\n\nEach release also has a `SHA256SUMS` file. To check both:\n\napksigner verify --print-certs MetroWinLauncher-26.11.4S.apk\n\nAndroid keeps the app updatable only with the same signing key, so install updates from this page. An F-Droid release is planned",
-      "changelog": "New: call history tile and app; attach a picture or file to a multimedia message; faster mail; navigation bar Action Center button, fingerprint swipe, dark bar at night; Start free mode and earlier Starts; trip followed in Maps. Banking apps protection on for everybody, news pictures on by default, notifications no longer only on Start, storage refreshes by itself.",
+      "changelog": "# MetroWin Launcher 26.11.5S\n\n**English** · [Italiano](#italiano)\n\nEverything new since 26.11.4S.\n\n- **Tile counters, notifications taken back**: a notification that an app (or the system) takes back, such as a chat you read on another device, stayed counted on the tile of its app, because the launcher kept counting the copy it holds for the Action Center. The tiles now count only what Android still shows; the Action Center keeps its copy as before, and a newer post of the same chat counts again.\n\n---\n\n<a id=\"italiano\"></a>\n\n# MetroWin Launcher 26.11.5S\n\nTutte le novità dalla 26.11.4S.\n\n- **Contatori dei riquadri, notifiche ritirate**: una notifica che un'app (o il sistema) ritira, per esempio una chat letta su un altro dispositivo, restava contata sul riquadro della sua app, perché il launcher continuava a contare la copia che tiene per l'Action Center. I riquadri ora contano solo ciò che Android mostra ancora; l'Action Center tiene la sua copia come prima e un nuovo messaggio della stessa chat conta di nuovo.",
       "package": "com.metrowin.launcher",
       "repository": "developerkenshi-coder/MetroWinLauncher",
       "sourceType": "source_available",
       "license": "GPL-3.0",
       "shizukuRole": "mandatory",
-      "releaseTag": "v26.11.4S",
-      "version": "26.11.4S",
-      "versionName": "26.11.4S",
-      "publishedAt": "2026-12-07T21:32:13Z",
-      "versionCode": "105",
+      "releaseTag": "v26.11.5S",
+      "version": "26.11.5S",
+      "versionName": "26.11.5S",
+      "publishedAt": "2026-12-09T22:54:53Z",
+      "versionCode": "106",
       "icon": "https://raw.githubusercontent.com/developerkenshi-coder/MetroWinLauncher/e787b7b73e9a9def61b4e50abab7ad0c9a4c0bb3/fastlane/metadata/android/en-US/images/icon.png",
-      "releaseUrl": "https://github.com/developerkenshi-coder/MetroWinLauncher/releases/tag/v26.11.4S",
+      "releaseUrl": "https://github.com/developerkenshi-coder/MetroWinLauncher/releases/tag/v26.11.5S",
       "embeddedIcon": "data:image/webp;base64,UklGRvwCAABXRUJQVlA4IPACAABwGACdASqAAIAAPj0YikMiIaEYBCAgA8SxBQtj5AnP1zXiuP/jn+4H/A6sHVzu3/AMoc4A/sH8d/Hb3AfwD8wP4B2gH6Af5D+O7wD9jP0396X+q/oB2AH9w/1Xqyf6P2AP0l9m7ykv2Q+F79m/0i9mnVhggBZaTTAwbKFDDUNiKTWytCa8R4QLGxNFpk6/Sqio88JdkAt0FXqH2MfuYyylL5nP4f/BoislPvemL7l+YYco6429Fx420QnWwD9JQW7szlj0jkYm2jTmpAAA/sKvwjoI6COvEKv9IfldkJZ9IK5X+BTjFv/dgxxwPW4Kiz39U3eUn3WrGwksF8P0FQiAkbkLWN0sXXmFosQsOs/cqdnpE2scrasDDaQ7FWiwHJ8n6RHm88v1r3cfAGM4Tk3r1rcBZ/b1/r5f6PAafYcEGn6RTn+HunhMGJnGgnLxd8uYRHXByMhOhse/rrxpo3h1nFssp1Mc74t6nvHbSBk/i3RTjAgJAEwAT3wEkG5rxg29DHQGKq/vYk0BqyIy7pIX/iFmicOa9L1UMwcSRt+OqtgArBdO1nwBp37Eu85wQzcArEpn3rotfAsqEXiRAMOl93mrWOM0beoXwTM31ke0uD7Ku7NZmTw6qDT20eHaNfE3UkJIh2pNmg6O9JVN7if3leXKADwfxEeO+j0PbcrEf2Y3hYGQUqBVYhAaFhrBuH4WPuKe7SIytRDV+jDv83cPn68Z6YiV2fAEdYPlO26yEN5d0skYRfGU49C43CTqrU+QoQp9ekeONxJ4I+OI36flQ2ZwcJS6bwgsRy9TZvavs4+uzYDlzpBaW+NaDsg4tbrwXaFjtvZudnYP63vf2x9LpvGt4u5Nn7JXXoymiNAWWfCKabAcfQ0IvFQjiOIARiAKdjyc2YlWZWsQ0NItNIhDwICQVTdvpfpVxsRH/1d1DU2K0WPCpor3e4+AYxqRhdXia+R64FVXaGCzvp3OsPhEFMlfJh6AHRfI9AYAAAAAAA==",
       "githubStars": 72,
       "apk": {
-        "name": "MetroWinLauncher-26.11.4S.apk",
-        "size": 14044184,
-        "download": "https://github.com/developerkenshi-coder/MetroWinLauncher/releases/download/v26.11.4S/MetroWinLauncher-26.11.4S.apk",
+        "name": "MetroWinLauncher-26.11.5S.apk",
+        "size": 14027172,
+        "download": "https://github.com/developerkenshi-coder/MetroWinLauncher/releases/download/v26.11.5S/MetroWinLauncher-26.11.5S.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -23236,7 +23236,7 @@
         ],
         "minSdkVersion": 26,
         "targetSdkVersion": 36,
-        "downloadCount": 90,
+        "downloadCount": 57,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "b5e052ebc548efa1c5716b85e0d20ffcbcd30e31c6761ebcc234a9dde7df0c61"
@@ -39467,25 +39467,25 @@
       "name": "揪咪 Jiumi",
       "shortDescription": "看清应用在前台和后台做了什么，再决定留下、限制、停用还是卸载。",
       "longDescription": "看清应用在前台和后台做了什么，再决定留下、限制、停用还是卸载。\n\nAndroid 11 及以上 · 64 位 ARM · 安装包约 4 MB · Apache 2.0\n\n「应用」页按来源整理应用。在应用详情里查看行为记录，再决定要不要改动。所有管理操作都由你发起，揪咪改动后会读回系统状态确认是否生效，系统拒绝时显示原因。\n\n「设置 › 应用管理」的「执行身份」显示这些操作以谁的身份执行。使用 Root，或以 Root 启动的 Shizuku 时，停用、启用应用，以及卸载、恢复预装应用以 Root 身份执行，能更改手机不允许 shell 更改的系统应用。使用无线调试或网络调试时，应用管理以 shell 身份执行。部分系统应用会受手机限制，揪咪会说明原因。自行安装的应用由 shell 卸载和恢复。卸载仅影响当前用户，工作资料或分身里的同一应用会保留。\n\n核心系统组件默认受保护。改动手机依赖的组件可能影响系统功能，揪咪会在操作前提示风险。\n\nAndroid 在应用运行时会产生权限访问记录、连接表、系统跟踪和事件日志。揪咪探针以 **shell 身份**读取可用的系统信号，App 再按规则整理成记录，存入手机上的数据库。监测过程不会向其他应用注入代码。停用、卸载、关闭权限或断网等操作需要你在应用管理中主动发起。\n\n四种方式都以 shell 身份运行探针。只有使用 Root，或以 Root 启动的 Shizuku 时，上文列出的应用管理操作会以 Root 身份执行。\n\n1. 在运行 Android 11 或更高版本的 64 位 ARM 手机上，从 [GitHub Releases](https://github.com/ybblab/Jiumi/releases/latest) 下载并安装 APK。\n\n2. 首次打开时选择启动方式。推荐使用无线调试：连接 Wi-Fi，按引导允许通知、开启开发者选项，并在揪咪的通知里输入系统显示的 6 位配对码。通知栏输不了时，在第 3 步点「通知栏输不了配对码？」，改用分屏、小窗或快捷设置磁贴输入。手机已开启 ADB 端口时，也可以选择网络调试。\n\n3. 到「监测」页点「开始监测」。监测期间通知栏会显示常驻通知，可以从通知或 App 停止监测。\n\n重启手机、更新揪咪或调试服务中断后，揪咪会在所选连接可用时尝试续上同一次监测，回到揪咪时也会再试一次。如果卡片显示「监测已中断」，请恢复所选连接后点「恢复」。中断的时间不计入监测时长。\n\n使用网络调试时，探针停止后揪咪会尝试用之前连接过的端口或重新查找本机端口来续上监测。找不到端口或需要授权时，会在监测卡片上提示。",
-      "changelog": "- 点击「开始监测」后，界面会及时显示监测状态。也修复了使用 Root 时监测可能启动失败的问题。\n- 修复监测意外停止记录后无法重新开始的问题。如果结束监测时卡住，现在可以直接结束本次监测。\n- 监测记录保留最近 30 天，切换日期范围和查看应用详情更流畅。\n- 统计只算成功访问的次数。被系统拒绝的尝试仍可在应用详情中查看。没开监测时，如果 Android 有记录，图上会用虚线显示。\n\n- The app now updates right away when you tap “Start monitoring.” We also fixed an issue that could prevent monitoring from starting with Root.\n- Fixed an issue that could prevent monitoring from restarting after it stopped recording unexpectedly. You can now end a session if it gets stuck while stopping.\n- Monitoring records are kept for 30 days. Switching date ranges and viewing app details are smoother.\n- Totals count successful accesses only. Blocked attempts are still shown in each app’s details. When monitoring was off, any available Android records appear as a dashed line on the chart.",
+      "changelog": "- 新增「权限」页，可按权限查看应用、管理支持的权限，并撤销揪咪做过的改动。\n- 应用详情新增后台限制和应用档案，可查看版本、签名及应用组件等信息。\n- 支持导出单个应用的记录和安装包；导出内容新增便于分析的摘要。\n- 时间线新增「拉起」筛选；域名记录新增绕过名单，并可在其他 VPN 使用期间自动暂停和恢复。\n- 优化权限页面和应用档案的加载速度，修复监测记录及应用清单的多处问题。\n\n- Added a Permissions tab to review and manage supported access and undo changes made by Jiumi.\n- Added background limits and an app profile with version, signing, and component information.\n- Added single-app exports with records and APKs, and a summary to make exported data easier to analyze.\n- Added a process-start timeline filter and a separate domain-recording bypass list. Domain recording pauses while another VPN is active and resumes afterward.\n- Improved page loading and record processing, and fixed monitoring, domain, and app inventory issues.",
       "package": "com.ybblab.jiumi",
       "repository": "ybblab/Jiumi",
       "sourceType": "open_source",
       "license": "Apache-2.0",
       "shizukuRole": "mandatory",
-      "releaseTag": "v0.8.2",
-      "version": "0.8.2",
-      "versionName": "0.8.2",
-      "publishedAt": "2026-12-06T16:28:40Z",
-      "versionCode": "19",
+      "releaseTag": "v0.9.0",
+      "version": "0.9.0",
+      "versionName": "0.9.0",
+      "publishedAt": "2026-12-09T16:00:10Z",
+      "versionCode": "20",
       "icon": "https://raw.githubusercontent.com/ybblab/Jiumi/1129e4267d53ec9175c40fe195cfb27410105b3e/code/app/src/main/res/mipmap-hdpi/launcher_art.png",
-      "releaseUrl": "https://github.com/ybblab/Jiumi/releases/tag/v0.8.2",
+      "releaseUrl": "https://github.com/ybblab/Jiumi/releases/tag/v0.9.0",
       "embeddedIcon": "data:image/webp;base64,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",
       "githubStars": 2281,
       "apk": {
-        "name": "jiumi-0.8.2.apk",
-        "size": 5801580,
-        "download": "https://github.com/ybblab/Jiumi/releases/download/v0.8.2/jiumi-0.8.2.apk",
+        "name": "jiumi-0.9.0.apk",
+        "size": 5957228,
+        "download": "https://github.com/ybblab/Jiumi/releases/download/v0.9.0/jiumi-0.9.0.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -39535,7 +39535,7 @@
         ],
         "minSdkVersion": 30,
         "targetSdkVersion": 35,
-        "downloadCount": 5494,
+        "downloadCount": 3844,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "6509a287edd635ccb1c056d34c527d4950fc1325d0652e41f4a476cc071963e7"
@@ -47333,24 +47333,24 @@
       "name": "pixel-ims-x",
       "shortDescription": "Работа приложения строится на базе штатного системного API `CarrierConfigManager` с использованием привилегий **Shizuku-Next** (адаптированного форка Shizuku с полной поддержкой An",
       "longDescription": "Работа приложения строится на базе штатного системного API `CarrierConfigManager` с использованием привилегий **Shizuku-Next** (адаптированного форка Shizuku с полной поддержкой Android 16–17):\n\n1. [Шаг 1. Скачивание и установка приложений](#-шаг-1-скачивание-и-установка-приложений)\n\n2. [Шаг 2. Активация меню «Для разработчиков»](#️-шаг-2-активация-меню-для-разработчиков)\n\n3. [Шаг 3. Сопряжение и запуск Shizuku-Next](#-шаг-3-сопряжение-и-запуск-shizuku-next)\n\n4. [Шаг 4. Включение VoLTE и VoWiFi](#-шаг-4-включение-volte-и-vowifi)\n\n5. [Шаг 5. Проверка работоспособности](#-шаг-5-проверка-работоспособности)\n\n6. [Сохранение настроек после перезагрузки](#-сохранение-настроек-после-перезагрузки)\n\n7. [Решение частых проблем (FAQ)](#-решение-частых-проблем-faq)\n\n8. [Возможности этого форка и сборка из исходников](#-возможности-этого-форка-и-сборка-из-исходников)\n\n9. [Лицензия и благодарности](#-лицензия-и-благодарности)\n\n1. Перейдите на страницу релизов [**Shizuku-Next**](https://github.com/rushiranpise/Shizuku-Next/releases), раскройте вкладку **Assets** у самой свежей версии, скачайте файл с расширением `.apk` и установите его.\n\n2. Перейдите в раздел релизов [**Pixel IMS X**](https://github.com/bkaganovich-stack/pixel-ims-x/releases), аналогично откройте блок **Assets**, скачайте `.apk` и установите приложение на смартфон.",
-      "changelog": "## Pixel IMS X 2.3.2\n\nA maintenance release: the app is built with newer tools and the APK is smaller. The app's behavior is unchanged from 2.3.1.\n\n### 🔧 Changes\n\n- **APK size:** 5.4 → 4.4 MB. The build moved to Gradle 9.9 and Android Gradle Plugin 9.5, whose code shrinker also removes unused resources.\n- **Release check:** every release is now checked on an Android emulator before it is published. The check covers the signature, bytecode verification and app launch, so a crash like the one in 2.3.0 is caught first.\n\n### ⬆️ Updating\n\nInstall `PixelIMSX-2.3.2-v32.apk` over 2.3.1 or 2.2.x, or update in ShizuStore. Your settings are kept.\n\n### 🧪 Tested\n\n- Automated release check on an Android 16 emulator: bytecode verification and launch.\n- Pixel 11 Pro XL (`CP4A.261205.008.B2`), installed over 2.3.1:\n  - forced bytecode verification (`cmd package compile -m verify -f`) reports no errors, and the app starts;\n  - Shizuku, the SIM screens, *Dump config* and *Expert mode*, applying settings with write verification, the Quick Settings tiles and auto-apply after a reboot all work.\n\n---\n\n> **Requirements:** Shizuku ≥ 13 with Wireless Debugging enabled. No root required.\n\nSigning certificate SHA-256 (same as 1.3.10 – 2.3.1):\n```\n96c27bcc020739f63a7f438f17155ad68d24e67bbd9800b048ceeb78b64113e8\n```",
+      "changelog": "## Pixel IMS X 2.3.4\n\n### 🌐 Changes\n\n- **Japanese and Chinese** are now complete: auto-apply, the settings file, the boot log and the auto-apply notification were still shown in English and are now translated.\n\nThe app's behavior is unchanged from 2.3.3.\n\n### ⬆️ Updating\n\nInstall `PixelIMSX-2.3.4.apk` over 2.3.x or 2.2.x, or update in ShizuStore. Your settings are kept.\n\n### 🧪 Tested\n\n- Automated release check on an Android 16 emulator: signature, bytecode verification and launch.\n- Pixel 11 Pro XL (`CP4A.261205.008.B2`), installed over 2.3.3:\n  - forced bytecode verification (`cmd package compile -m verify -f`) reports no errors, and the app starts;\n  - Shizuku, the SIM screens, applying settings and the Quick Settings tiles work.\n\n---\n\n> **Requirements:** Shizuku ≥ 13 with Wireless Debugging enabled. No root required.\n\nSigning certificate SHA-256 (same as 1.3.10 – 2.3.3):\n```\n96c27bcc020739f63a7f438f17155ad68d24e67bbd9800b048ceeb78b64113e8\n```",
       "package": "io.github.bkaganovich_stack.pixelimsx",
       "repository": "bkaganovich-stack/pixel-ims-x",
       "sourceType": "source_available",
       "license": "GPL-3.0",
       "shizukuRole": "mandatory",
-      "releaseTag": "v2.3.2",
-      "version": "2.3.2",
-      "versionName": "2.3.2",
-      "publishedAt": "2026-12-07T06:40:47Z",
-      "versionCode": "32",
-      "releaseUrl": "https://github.com/bkaganovich-stack/pixel-ims-x/releases/tag/v2.3.2",
+      "releaseTag": "2.3.4",
+      "version": "2.3.4",
+      "versionName": "2.3.4",
+      "publishedAt": "2026-12-09T20:37:35Z",
+      "versionCode": "34",
+      "releaseUrl": "https://github.com/bkaganovich-stack/pixel-ims-x/releases/tag/2.3.4",
       "embeddedIcon": "data:image/webp;base64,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",
       "githubStars": 22,
       "apk": {
-        "name": "PixelIMSX-2.3.2-v32.apk",
-        "size": 4514257,
-        "download": "https://github.com/bkaganovich-stack/pixel-ims-x/releases/download/v2.3.2/PixelIMSX-2.3.2-v32.apk",
+        "name": "PixelIMSX-2.3.4.apk",
+        "size": 4534737,
+        "download": "https://github.com/bkaganovich-stack/pixel-ims-x/releases/download/2.3.4/PixelIMSX-2.3.4.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_NETWORK_STATE"
@@ -47382,7 +47382,7 @@
         ],
         "minSdkVersion": 28,
         "targetSdkVersion": 36,
-        "downloadCount": 119,
+        "downloadCount": 58,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "96c27bcc020739f63a7f438f17155ad68d24e67bbd9800b048ceeb78b64113e8"
@@ -54421,26 +54421,26 @@
       "name": "kiosk-satellite",
       "shortDescription": "Kiosk Satellite is an Android app designed for dedicated Home Assistant kiosks, with native Voice Satellite support, synchronized music playback and photo screensavers.",
       "longDescription": "Kiosk Satellite is an Android app designed for dedicated Home Assistant kiosks, with native Voice Satellite support, synchronized music playback and photo screensavers.\n\nKiosk Satellite is fully local and free for personal, non-commercial use.\n\nDownload · Get started · Docs · Ground Control\n\n&bull; **Native voice control:** Kiosk Satellite is a Home Assistant Assist satellite on its own, with [Voice Satellite](https://kiosksatellite.com/docs/voice-satellite/) built in: ten skins, timers, announcements and wake word detection that works with the screen off or, with background listening enabled, while another app is open. Nothing to install in Home Assistant.\n\n&bull; **Dashboard performance:** Optional [optimizations](https://kiosksatellite.com/docs/optimizations/) reduce unnecessary dashboard updates and pause rendering during screensavers to lower CPU and GPU usage on older devices. Voice and the Home Assistant connection stay active.\n\n&bull; **[Native dashboards](https://kiosksatellite.com/docs/native-dashboards/):** Dashboards drawn directly by Kiosk Satellite with no WebView in between, so they open fast and scroll smoothly, even on an Echo Show 5. Start from a template filled with your own entities, then change it in the editor on the kiosk or in the remote admin. Skins and cards from [plugins](https://kiosksatellite.com/docs/plugins/) give them a look of their own.\n\n&bull; **[Music playback](https://kiosksatellite.com/docs/sendspin/):** Synchronized Music Assistant audio through Sendspin, AirPlay from an iPhone, iPad or Mac and the option to follow a Home Assistant or Sonos player. The full-screen Now Playing view shows album art, playback controls and supported lyrics, and the [Music Library](https://kiosksatellite.com/docs/music-library/) browses Music Assistant, Home Assistant or Sonos and plays on any speaker.\n\n&bull; **Screensavers:** [Immich albums](https://kiosksatellite.com/docs/immich/), local photos, clocks, weather mood and a live night sky, with motion, face or presence detection to wake the kiosk.\n\n&bull; **[Motion, face and person detection](https://kiosksatellite.com/docs/camera/):** The device camera detects motion and faces on the device itself. Motion wakes the screen when someone walks up and holds off the screensaver while the room is in use. Face detection wakes it only when someone looks at the screen, so people walking past leave the screensaver up. Person detection uses the built-in sensor on supported devices. Motion and person also show up in Home Assistant as sensors for your automations.\n\n&bull; **Home Assistant integration:** The built-in [ESPHome connection](https://kiosksatellite.com/docs/esphome/) exposes screen controls, volume and device sensors. An optional Bluetooth proxy relays nearby Bluetooth devices to Home Assistant.\n\n&bull; **Remote administration:** Configure the app, view live screenshots, read logs and back up settings from a browser. [Fleet management](https://kiosksatellite.com/docs/fleet/) shares configuration profiles and coordinates updates across multiple kiosks.\n\n&bull; **Intercom:** Make voice or video calls between kiosks or broadcast to all kiosks at once using the [Intercom](https://kiosksatellite.com/docs/intercom/) feature. Kiosks are auto discovered in the local network.",
-      "changelog": "## What's new in Kiosk Satellite 2026.12.10\r\n\r\nThis release lets native dashboard actions ask before they run and gives plugin cards lists, list functions, popups of their own and content-sized heights, so cards that needed code can now be made without it. It also adds seconds to the Clock and weather card, alarms on plugin screensavers and fixes for the entity picker.\r\n\r\n### New Feature: Ask before an action runs\r\n\r\nA card's **Tap** and **Hold** actions have a new **Ask to confirm** switch, on the kiosk and in the remote admin. See [Tap and hold](https://github.com/jxlarrea/kiosk-satellite/blob/main/docs/native-dashboards.md#tap-and-hold).\r\n\r\n- **A question first.** With it on, a tap shows a question with **Cancel** and **Confirm**, and the action runs only on **Confirm**, so opening the garage or disarming the alarm can't happen by accident.\r\n- **Your own words.** **Question** sets the text. Without it, the kiosk asks a plain question.\r\n- **Over everything on the dashboard.** The question shows over a popup or a more info dialog, and closes unanswered after a minute. It's saved as `confirmation` on the action, the same key Home Assistant's own dashboards use.\r\n\r\n### Improvements\r\n\r\n- **Seconds on the Clock and weather card (#1797).** **Show seconds** under the clock shows the seconds after the minutes, small with their tops level with the time's digits, as in Home Assistant's clock. On a 12 hour clock, AM or PM sits under them. It's off by default, and the card only redraws every second while it's on screen.\r\n- **Alarms on a plugin's screensaver (#1794).** A plugin's native screensaver can show a ringing alarm with its own label, Snooze and Stop, as Clock and Weather Mood do with **Let alarms take over**. A double tap closes the screensaver and the alarm keeps ringing on its own view.\r\n- **Lists in a plugin card's settings.** A plugin's card can keep rows of its own, such as each door's name, sensor and lock, edited on the kiosk and in the remote admin with the same row editor plugin settings use. The rows travel with the dashboard.\r\n- **List functions in plugin card templates.** A card's template can count, filter and list its rows by the state of their entities, such as the doors left open, with `filter`, `find`, `map`, `count`, `any`, `all` and `sum`.\r\n- **Popups that belong to a plugin card.** A plugin's card can bring its own popup, such as the details behind a summary. A tap opens it in the same sheet a Popup card uses, with nothing extra to add to the dashboard.\r\n- **Plugin cards as tall as what they show.** A plugin card with `\"rows\": \"auto\"` in its manifest is as tall as what it draws, and its **Size** settings show **Fit to content**.\r\n- **Entity domains for plugin settings.** A plugin's entity setting and a list row's entity field take `domains`, such as `[\"binary_sensor\", \"lock\"]`, so the picker only lists those entities.\r\n\r\n### Fixes\r\n\r\n- **The entity picker couldn't reach Home Assistant on a kiosk that starts on a native dashboard (#1793).** If one entity had an attribute Home Assistant couldn't send, the picker showed **Could not reach Home Assistant** while the dashboard's cards worked. The entities are now read another way when that happens, leaving out only the entity at fault.\r\n- **The entity picker showed old states (#1793).** With **Filter dashboard updates** on, entities off the dashboard's current view showed the state they had when the page loaded. The picker now shows every entity's current state.",
+      "changelog": "## What's new in Kiosk Satellite 2026.12.11\r\n\r\nThis release brings a Timers card for native dashboards and a new Audio only choice that keeps timers off the rest of the screen. It also adds card colors that follow an entity's state, a Wood skin, timers for plugins and typed colors in the color picker. It fixes intercom video on an older Galaxy tablet, MJPEG cameras that never played and cards that shrank in the editor.\r\n\r\n### New Feature: Timers card\r\n\r\n**Timers** under **Controls** in **Add card** shows the kiosk's timers on a native dashboard, its own and the ones other kiosks share. See [Timers card](https://github.com/jxlarrea/kiosk-satellite/blob/main/docs/native-dashboards.md#timers-card).\r\n\r\n- **Four styles.** **Style** shows the time left as a bar with a knob where the time ends, a fill of the timer's row or tile, a dial of ticks or flip cards.\r\n- **Rows or tiles.** **Layout** puts each timer in a row or in tiles side by side, as many to a line as the card's width holds.\r\n- **Controls on each timer.** A running timer has a minute more, **Pause** or **Resume** and **Cancel**. A paused timer turns amber and a finished one turns red and glows with **Time's up** and **Dismiss**.\r\n- **Set a timer on the card.** The plus opens a panel to set a timer of any length, with buttons that add time or a keypad that takes digits from the right like a microwave. **Quick timers** start a timer of a set length with one tap.\r\n- **Sample timers while you edit.** With no timer running, the card shows two sample timers in the editor so you can pick a style.\r\n- **Timers on the dashboard alone.** Pair the card with **Show timers as** set to **Audio only** and the timers ring and show only on the dashboard.\r\n\r\n### New Feature: Colors by state\r\n\r\n**Colors by state** in a card's settings changes the card's colors with the state of its entity, on the kiosk and in the remote admin (#1813). See [Colors by state](https://github.com/jxlarrea/kiosk-satellite/blob/main/docs/native-dashboards.md#colors-by-state).\r\n\r\n- **A color for each state.** A window's card can be green while the window is closed, amber while it is open and red while Home Assistant cannot reach it.\r\n- **The same conditions as Visibility.** Each color has an **Icon color**, a **Background color** or both, and shows under conditions that can also follow a number, the time or who is at the kiosk.\r\n- **Lists of entities.** On an Entities, Glance or Badges card each entity takes its colors from its own state.\r\n- **Works offline.** The colors are worked out on the kiosk, so they still show while Home Assistant cannot be reached.\r\n\r\n### Improvements\r\n\r\n- **Keep timers off the screen (#1808).** **Show timers as** under **Settings > Timers** replaces the **Show timers as pills** switch with **Full screen view**, **Pills** and **Audio only**. With **Audio only**, the Timers view stays closed and no pills are drawn, while timers still ring until they are dismissed.\r\n- **A Wood skin for native dashboards.** **Wood** under **Settings > Native Dashboards > User Interface > Skin** shows the cards as panels of wood on a wooden page, walnut with the dark theme and pale maple with the light one.\r\n- **Timers for plugins (#1814).** Plugins can read, start, pause, resume, cancel and dismiss the kiosk's timers and the ones other kiosks share, and set the time one has left. See [Timers](https://github.com/jxlarrea/kiosk-satellite-plugins/blob/main/docs/ks-api.md#timers) in the plugin SDK documentation.\r\n- **Type a color in the color picker (#1816).** Tap the values at the top of the color picker to type a hex or RGB color, with an opacity where the picker has one.\r\n- **Show Bluetooth for a followed speaker (#1807).** **Show Bluetooth** on the main **Media Player** page decides whether the player shows while the followed speaker plays its Bluetooth input. That helps a kiosk paired with its own speaker, where every sound it played brought up a player titled **Not Provided**.\r\n- **Lists that fit in plugin card templates.** A plugin card can show as many names as fit with a count of the rest, such as **Garage, Patio +2**, measured on each kiosk's screen.\r\n- **The Timers settings are split into pages.** **Full screen view** or **Pills**, **Shared timers** and **When a timer ends** each have their own page. No setting changed its name or its value.\r\n- **Show TV and line-in is one setting on the main Media Player page.** It was a switch on the **Sonos** page and another on the **Music Assistant** page, and it now applies to whichever external source is picked.\r\n- **The voice skin's animation stops while a video result plays (#1806).** Animated skins hold still while a video is open, so the video no longer drops frames on some tablets.\r\n\r\n### Fixes\r\n\r\n- **Cards sized to their content could shrink after a settings change.** A Markdown card, a plugin card with **Fit to content** or a Timers card hid most of its content after a change that kept its height, such as clearing its title.\r\n- **Intercom video did not send from a Galaxy Tab A 10.1 (2016) held in portrait (#1817).** The camera's 1920 x 1080 picture is now scaled down to the size the call asks for, so video sends in portrait and at the right bitrate in landscape.\r\n- **MJPEG cameras whose pictures have padding between their segments never played.** These cameras stayed on **Connecting** and now play like any other.\r\n- **Copy link in the remote admin's Native Dashboards tab copied nothing (#1802).** The link is now copied, and the toast says **Could not copy** and shows the link if the browser refuses.\r\n- **The remote admin's update dialog asked for a confirmation on a kiosk that installs silently (#1809).** The dialog now matches the Overview's notice for a device owner or a kiosk using Shizuku.",
       "package": "me.jxl.kiosk_satellite",
       "repository": "jxlarrea/kiosk-satellite",
       "sourceType": "source_available",
       "license": "NOASSERTION",
       "shizukuRole": "mandatory",
-      "releaseTag": "2026.12.10",
-      "version": "2026.12.10",
-      "versionName": "2026.12.10",
-      "publishedAt": "2026-12-09T13:33:10Z",
-      "versionCode": "391",
+      "releaseTag": "2026.12.11",
+      "version": "2026.12.11",
+      "versionName": "2026.12.11",
+      "publishedAt": "2026-12-10T02:12:40Z",
+      "versionCode": "392",
       "icon": "https://raw.githubusercontent.com/jxlarrea/kiosk-satellite/0603778daa8458a9fce30ae0c3eceeaba443227e/app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
       "banner": "https://raw.githubusercontent.com/jxlarrea/kiosk-satellite/0603778daa8458a9fce30ae0c3eceeaba443227e/app/remote-ui/static/ks_banner_dark.svg",
-      "releaseUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/tag/2026.12.10",
+      "releaseUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/tag/2026.12.11",
       "embeddedIcon": "data:image/webp;base64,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",
       "githubStars": 3286,
       "apk": {
-        "name": "kiosk-satellite-2026.12.10.apk",
-        "size": 305183725,
-        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.10/kiosk-satellite-2026.12.10.apk",
+        "name": "kiosk-satellite-2026.12.11.apk",
+        "size": 305791432,
+        "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.11/kiosk-satellite-2026.12.11.apk",
         "manifestPermissions": [
           {
             "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -54571,7 +54571,7 @@
         ],
         "minSdkVersion": 24,
         "targetSdkVersion": 36,
-        "downloadCount": 211,
+        "downloadCount": 107,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
@@ -54579,11 +54579,11 @@
       },
       "variants": [
         {
-          "name": "kiosk-satellite-2026.12.10.arm64-v8a.apk",
-          "size": 131270050,
-          "versionCode": "391",
-          "versionName": "2026.12.10",
-          "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.10/kiosk-satellite-2026.12.10.arm64-v8a.apk",
+          "name": "kiosk-satellite-2026.12.11.arm64-v8a.apk",
+          "size": 131484541,
+          "versionCode": "392",
+          "versionName": "2026.12.11",
+          "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.11/kiosk-satellite-2026.12.11.arm64-v8a.apk",
           "manifestPermissions": [
             {
               "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -54714,18 +54714,18 @@
           ],
           "minSdkVersion": 24,
           "targetSdkVersion": 36,
-          "downloadCount": 2646,
+          "downloadCount": 1769,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
           ]
         },
         {
-          "name": "kiosk-satellite-2026.12.10.armeabi-v7a.apk",
-          "size": 110480294,
-          "versionCode": "391",
-          "versionName": "2026.12.10",
-          "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.10/kiosk-satellite-2026.12.10.armeabi-v7a.apk",
+          "name": "kiosk-satellite-2026.12.11.armeabi-v7a.apk",
+          "size": 110694785,
+          "versionCode": "392",
+          "versionName": "2026.12.11",
+          "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.11/kiosk-satellite-2026.12.11.armeabi-v7a.apk",
           "manifestPermissions": [
             {
               "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -54856,18 +54856,18 @@
           ],
           "minSdkVersion": 24,
           "targetSdkVersion": 36,
-          "downloadCount": 1816,
+          "downloadCount": 1153,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
           ]
         },
         {
-          "name": "kiosk-satellite-2026.12.10.x86_64.apk",
-          "size": 127955703,
-          "versionCode": "391",
-          "versionName": "2026.12.10",
-          "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.10/kiosk-satellite-2026.12.10.x86_64.apk",
+          "name": "kiosk-satellite-2026.12.11.x86_64.apk",
+          "size": 128170194,
+          "versionCode": "392",
+          "versionName": "2026.12.11",
+          "download": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.11/kiosk-satellite-2026.12.11.x86_64.apk",
           "manifestPermissions": [
             {
               "name": "android.permission.ACCESS_COARSE_LOCATION"
@@ -54998,7 +54998,7 @@
           ],
           "minSdkVersion": 24,
           "targetSdkVersion": 36,
-          "downloadCount": 39,
+          "downloadCount": 26,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "2a77134ce11f65ba9d08bed669fdcb742a25633c5665a6135aeca30040b068fc"
@@ -55300,27 +55300,79 @@
       "name": "Retro Toolbox",
       "shortDescription": "A toolbox for people who own retro consoles and handhelds. Retro Toolbox puts the jobs",
       "longDescription": "A toolbox for people who own retro consoles and handhelds. Retro Toolbox puts the jobs\n\nthat usually take a PC, a terminal and five different programs into one app:\n\nIt runs on Android, macOS, Windows, Linux, ARM64 Linux handhelds (Knulli, muOS, ROCKNIX and\n\nother PortMaster firmwares) and, headless, as a Docker image you open in the browser.\n\nOld sports games are stuck with the rosters of the year they shipped. The **Sports** menu fetches\n\ncurrent teams and players, lets you edit them, and writes them into a ROM or disc image you already\n\nown. It runs on the [`retro_roster_patcher`](https://github.com/hiitsgabe/retro_roster_patcher)\n\nlibrary inside the app; no terminal, no Python install.\n\nPS1 and PS2 games are hidden on handhelds: their disc images need more memory than those devices have.\n\nmulti-track `.cue`/`.bin` discs go in and come out the same way.\n\none patch and can update the national teams too; ISS 2000 and ISS Deluxe put the clubs in their national-team\n\nslots and can fill the slots they leave with today's national squads; ISS Deluxe groups the clubs on",
-      "changelog": "## Retro Toolbox v0.9.8\n\n### Changes\n\n- chore: bump version to 0.9.8+98\n- chore(deps): bump background_downloader for the speed and stitch fixes\n- feat(download): show the strategy probe and the chunk join in the progress row\n- feat(download): measure before splitting a download into chunks\n- fix(download): split only downloads from hosts that cap each connection\n- fix(download): don't overwrite a running status with enqueued\n\n---\n\n### Downloads\n\n| Platform | File | Description |\n|----------|------|-------------|\n| 🤖 Android (arm64) | `retro_toolbox_arm64.apk` | Modern Android devices |\n| 🤖 Android (arm32) | `retro_toolbox_arm32.apk` | Older Android devices |\n| 🤖 Android (universal) | `retro_toolbox_universal.apk` | All architectures |\n| 🪟 Windows | `retro_toolbox_windows_x64.zip` | Windows x64 |\n| 🎮 Linux handheld | `retro_toolbox_handheld_arm64.zip` | PortMaster on ARM64 handhelds (Knulli, MuOS, ROCKNIX); glibc 2.34+ |\n| 🐧 Linux | `retro_toolbox_linux_x64.tar.gz` | Linux x64 (GTK 3) |\n| 🍎 macOS (Apple Silicon) | `retro_toolbox_macos_arm64.dmg` | M1/M2/M3 Macs |\n| 🍎 macOS (Intel) | `retro_toolbox_macos_x64.dmg` | Intel Macs |\n\n### Android Installation\n1. Download the APK for your device (`arm64` for most modern phones)\n2. Enable \"Install from unknown sources\" in your settings if needed\n3. Install the APK\n\n### macOS Installation\n1. Download the DMG for your Mac\n2. Open the DMG and drag **Retro Toolbox.app** to Applications\n3. Right-click → Open on first launch to bypass Gatekeeper\n\n### Linux Installation\n1. Install GTK 3 if your distribution does not ship it (`libgtk-3-0`)\n2. Extract: `tar -xzf retro_toolbox_linux_x64.tar.gz`\n3. Run `./retro_toolbox`\n\n### Windows Installation\n1. Download and extract `retro_toolbox_windows_x64.zip`\n2. Run `retro_toolbox.exe`\n\n### Linux handheld (PortMaster: Knulli, MuOS, ROCKNIX)\n1. Download and extract `retro_toolbox_handheld_arm64.zip`\n2. Copy the contents of `ports/` (`Retro Toolbox.sh` and the `retrotoolbox/` folder) into the device's ports folder:\n   - Knulli: `roms/ports/` on the SHARE partition (or `smb://<device>/share/roms/ports`)\n   - MuOS: `ports/` on the SD card (`/mnt/mmc/ports` or `/mnt/sdcard/ports`)\n   - ROCKNIX: `roms/ports/` (`/storage/roms/ports`)\n3. Open PortMaster once if it was never opened, refresh the game list, then launch **Retro Toolbox** from Ports\n4. Controls: D-pad move, A open, B back, L1/R1 page. Needs glibc 2.34+ (flutter-pi). Logs: `ports/retrotoolbox/log.txt`",
+      "changelog": "## Retro Toolbox v1.0.0\n\n### Changes\n\n- chore: bump version to 1.0.0+100\n- fix(downloads): reuse buzzheavier clearance cookies and surface failure reasons\n\n---\n\n### Downloads\n\n| Platform | File | Description |\n|----------|------|-------------|\n| 🤖 Android (arm64) | `retro_toolbox_arm64.apk` | Modern Android devices |\n| 🤖 Android (arm32) | `retro_toolbox_arm32.apk` | Older Android devices |\n| 🤖 Android (universal) | `retro_toolbox_universal.apk` | All architectures |\n| 🪟 Windows | `retro_toolbox_windows_x64.zip` | Windows x64 |\n| 🎮 Linux handheld | `retro_toolbox_handheld_arm64.zip` | PortMaster on ARM64 handhelds (Knulli, MuOS, ROCKNIX); glibc 2.34+ |\n| 🐧 Linux | `retro_toolbox_linux_x64.tar.gz` | Linux x64 (GTK 3) |\n| 🍎 macOS (Apple Silicon) | `retro_toolbox_macos_arm64.dmg` | M1/M2/M3 Macs |\n| 🍎 macOS (Intel) | `retro_toolbox_macos_x64.dmg` | Intel Macs |\n\n### Android Installation\n1. Download the APK for your device (`arm64` for most modern phones)\n2. Enable \"Install from unknown sources\" in your settings if needed\n3. Install the APK\n\n### macOS Installation\n1. Download the DMG for your Mac\n2. Open the DMG and drag **Retro Toolbox.app** to Applications\n3. Right-click → Open on first launch to bypass Gatekeeper\n\n### Linux Installation\n1. Install GTK 3 if your distribution does not ship it (`libgtk-3-0`)\n2. Extract: `tar -xzf retro_toolbox_linux_x64.tar.gz`\n3. Run `./retro_toolbox`\n\n### Windows Installation\n1. Download and extract `retro_toolbox_windows_x64.zip`\n2. Run `retro_toolbox.exe`\n\n### Linux handheld (PortMaster: Knulli, MuOS, ROCKNIX)\n1. Download and extract `retro_toolbox_handheld_arm64.zip`\n2. Copy the contents of `ports/` (`Retro Toolbox.sh` and the `retrotoolbox/` folder) into the device's ports folder:\n   - Knulli: `roms/ports/` on the SHARE partition (or `smb://<device>/share/roms/ports`)\n   - MuOS: `ports/` on the SD card (`/mnt/mmc/ports` or `/mnt/sdcard/ports`)\n   - ROCKNIX: `roms/ports/` (`/storage/roms/ports`)\n3. Open PortMaster once if it was never opened, refresh the game list, then launch **Retro Toolbox** from Ports\n4. Controls: D-pad move, A open, B back, L1/R1 page. Needs glibc 2.34+ (flutter-pi). Logs: `ports/retrotoolbox/log.txt`",
       "package": "name.rafaismy.retrotoolbox",
       "repository": "hiitsgabe/retro_toolbox",
       "sourceType": "open_source",
       "license": "MIT",
       "shizukuRole": "mandatory",
-      "releaseTag": "v0.9.8",
-      "version": "0.9.8",
-      "versionName": "0.9.8",
-      "publishedAt": "2026-11-30T03:57:38Z",
-      "versionCode": "98",
+      "releaseTag": "v1.0.0",
+      "version": "1.0.0",
+      "versionName": "1.0.0",
+      "publishedAt": "2026-12-09T19:11:42Z",
+      "versionCode": "100",
       "icon": "https://raw.githubusercontent.com/hiitsgabe/retro_toolbox/b2b300144c11e72bb2ac09b384eefdb8fd559821/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
       "banner": "https://raw.githubusercontent.com/hiitsgabe/retro_toolbox/b2b300144c11e72bb2ac09b384eefdb8fd559821/branding/banner.png",
-      "releaseUrl": "https://github.com/hiitsgabe/retro_toolbox/releases/tag/v0.9.8",
+      "releaseUrl": "https://github.com/hiitsgabe/retro_toolbox/releases/tag/v1.0.0",
       "embeddedIcon": "data:image/webp;base64,UklGRhAPAABXRUJQVlA4WAoAAAAQAAAArwAArwAAQUxQSI4CAAABCrmybbttc/EAzFByVg6lk2KlylTpUOuT1OqjnHPO/gf3CiSIh+egAGqGt+U590bEBKDNQAJT81N7qc+RDJrPTwkCiXPJAsD1e2nk37sOwMM5yIGVO93E2MRmdCE2kez6isCGlU3I+s7vxIFx5JuRvgOZyIYSgJUvqe71qUJ4TVsRhCHkWNh9m/YbqhH7fOsLYq11iktPyJqqdBJWdFoqxV+lw0hlwvjKpWwl4MXXVCWFVskhoQ18SKypUic/4Oxl7qwjlQrnByvPMIHnrKlY53NMnMow87WJmkHjM2KnCFj8lGqq1olFCSews/YqVUm5VXrlFo6bwG46pHqNjoljctx42Kv14z27gRxAKLY+pAEVbPStIgClPEj7VDFoUkrINn8dNTqC/9rMAmU79ahk5zYCs27UE7pZkOVYJTVXMMnvpoGejMinGalo0OcHujIX6oqyx0ZToFHdfW2BY/+P/T/2/9j/Y+FDW6C6jY2mQBNGTYHiA12ZT1NX9PwuB3oyIpflWOmpgknIurGnJUc3C5TtpCduIzDb/HXU6Aj+azMLUsqDtK8j0KQUhGLrQxpoyOhbRQCQ48bDXq0f79kN5Ph/Ars81I/RMYFjQ2ftVaq0U6VXbuE4EIufUq0bJxYl4OQcM1+bqBk0PiOG007gOWvNOJ9jAqcv7QPrqBU4P1gpZ3ey1omTH9BmwIuvqdJIlRwS2kApxat0GLUB4yuXUtrt+KUnibUunIQVHWk7x8LuW+43esA+3/qCGNoPwMqXVPf6OoDXtBVBwDCzCVnf+Z04sNFnRvoOZCKTIefAyp1uYmxiM7oQm0h2fUVgGH4oAFy/l0b+vesAPOBckgSm5qf2Un80gebzU4JAok1WUDggXAwAAFA6AJ0BKrAAsAA+PR6LRKIhoRM5BOggA8Sxt3C48xgNPENGA+oP6rlq+i+/vL5Ur5mHLv/D8o72ReYB+pXSa8wH7XftJ7r/oy9AD9x+sq9ADy2P3I+DL92f2t9rPqAP//xL3+L+gDy4/wHSs+pvbrmGdEeKf7N/pf7LxX8AL1//l/ys4hoAH5X/Qv+NxneIB/Lf6h/yuOnoB/pn0AP+f/NfmB7d/qv/vf5j4Bv5x/Y/+Z/evbO9hn7n+y5+3JHWP+W9WX9B+XO+gtSIAEyJEd5YYsmNSuAT8Bty5MQ5J4cwQxJ0WWv+949ntk3yDbJSPXqSlGb9rZlrVUJtRGIZlRnDd5ramIcnDDCclBwqWF4SQqUlapfD3OXfMLr9d74S92CJVSF1vByPOLsiJLsNn6fErItEKMsk/0F/AfCGbL0xeHhoz+A5HLX51jtAB6W+yvA/uuGIDJGgqEgf9W62GiF8K61FjvGcg9f7Z680o0kcz4yyPMbpaukH8/qsCnAux5M7CRLCMUnVIJ9XSEXu3I/Upu8M4b7NBu4tROeDAzW34FVWNzLJnJgiX7IwRZkGU1Qy1FE8bEFNdRTFpf3wENMDqvq6rp15yqmnhHuSPEZjYkyJTSLICtYTzMAA/u6I/1xEAG5qZWfnvXKtUet2DGhYVHG3sThRQYIBYP+Q8uEzfhNzJzWKHRWFlpumVSPw6LfQVngs/XzQGwldFhQKtlO9hOGHHkyxQbZqNwg9fhC1/st2WZDsum5JwCtbryRhq8rXw7N0B+i8Y/kImiGZd+JXNTX9mdfMLGQUxYxnIhPl1gTu38XwvXxS7KEV+2TeAB6NDB8m7/bGtSpe8Pk6KbFGqhgOgjTWuJkMSRfTu9bWxc4m763WstifpL5mB99XjDzvhQ1II8EBTzNkMph/d4+rKY7jVaVqhctU3POp6gjrPhEMlvxt0TrgYqndoyRb7r+p0H1AcEAX/VDArgm7GkpZtG6CvdYTOiKEnKb1PgfnJ/+qheDbZ+kGDuj/d6e2SHdhU+vfd2AHD3LiTjFW924jA1HHVlhsOEFgTAKNyza1ZSzwEcxfOoU0S4msQ/hN2HT+I9Mleg/r4aGknRAj/oJ4zzDnz3Tjf6BJ+B1brb29vkOl1urHN/fGD8pAGxZUNTew1XBV6G2gE057JVqHBXuRZADXS+Yu+LUm/xOVh1hXgOaPILWcAVskPyzglXZUNDjDjbORNHozRUT/HX7NbcIlqeF9ZPqOMikScAJH9T38jMh+5yElr2LnHlOHHR1IYbHKK6cfJajFc4ZQ1L/sVoV/wkAkNfZoTLp4Or8OSMgWWVTQUgKLg5SbbBr1qFQ4xe/DCXUYicaeTG30eynwb9azIqa+VP3mzJ/VxOh3UlSjBi43oQLuQ7jC4C/5MJWMMCV5y2OanOdZRUvA++u/8A/WU3/CV7IaMKKq5K+dGzbTJ1xckSbNpS7SaHHmhjeO1Fcm5D70hITHvR5aZ7+YzsNeJoPR6dr2+NOVElVd+Mw/innMtBZl2nqqkukhwb/SS/O6+l3iEpC8MD7yVmiYGYA/FEwu8Da2hO2RphwzlGenTRBScu4335r/baHpjMXWvBja6sRmEskSr5vvQqXUQWBvP9WP3YzH8rV/9AnR6xtYQJX33MUwvQrdC3Y5mK+TiQyeSCG2GsHSLqELxYAHA0Sk9GoEtfhiHLhKQzAgsr0aiZed9FEsOJOwPr55PlPww3tVULYdZqRGQMwrkFa3pQDw3sEqVkF8+uV9SkpjT+NkE+nbZ0pR+q26M0gN4507ps/7bGyOqMSjXQqwmePt1uWtmdWFKZ15jnCyyvQTMhQY/+Oy9xTueZQ37ClTZ3+mFAUUAeatTnpeWlViQHEgxjD3YBC5PLRizH+bm6l5h/gKGcpmyEg4HOn8Yrjt0210D9jiARmSwj8jGw0n6s/SZzI0IavHLI0mutYhtexphYGEnwsmI+dK2VtDamPREwfArpDOFbWsRouR0Ix865SxoJQlzJWZ2jKuSWSuXfiLG3clgZazOTX4gYRdT4D6mGASp394X7TGJX+Rq81KSZOynfEkCHCflJgawDgHSFhK7NnMW7Jjz2MiFAEZSuInyqnZ9PQ2hDq1KViOn+EZDnT4K/KbzqAF/MU8vzyLC7tg7nERC1CEM6J+eOIGQ4G7DCUZRlA7djbNnvw1MbUVWie5eeWJsZznu5rsJq6wj/oGapE/JrNRv+FslxbLM8hr43AE4ulx1JfgkH6VnYoSeJ/+b3+SMAXMV4yHmM7oBIXq1HrXQjEhlzqrXezv5zce5VTPBollA65nYnp2he1kP2sQyZD8+o42DpK9s0aWIcocrci6YpghpSlv/O9wkZSeM+r3RA8zzhPEW3Ax8S7kYUMbmlYqEHTHeUPZB7NpzQeyjzPL7hle8VeYq0Oeu0ptNNT7fduZBcgjwW/e8//TQyUsAbONC9BRkYMtRB/aVXnuyqTppmRcpTml64cFn6H9Iv6hL2pBQrmoORjMZSP/0oZworfbnoIcBLpZuAJ9rSrZcxuDaQlmwyOD07Ip92DEotpK16l+uAKGRsBZzMAEm5bTkUfftTeMFjmptP+eanOWlyGVwum9Bzcs3hFofrj3qCp1rkmZIRBQGwenNewieoWoBUWjunNOnF0mS0P7xJ6OkTh6vp7RLiJvhkD9F+08f+rgpTzWD1y3qeeZnAyLh0jVebxZnO4A8KDhVyGb08jxN3fSy1SdGNnjzcfc1g2FZJzrqFNbC5ja7Ko9G//IMD5fAH4lgo5LhNf4SHrYR0IxpEt6fngLMmxH0WftBFdyJmmcPe9oEahPlgH5kpa7Gk7Y+7O2Pwu1z/1l1Sf6UMkcQT2k1eGIbClUEp28/hY/kyuemAaVTqnarii6aUxw80OTgotYkcvHGOvl4CZ4nf/UohC7wKeQI+GpetMKRnEOdqNkhWd9IuksRUBNXWuwEfNFN8F86/BMtBgKf0CXt6Urdt4yaNukH2Nt7HrDP/yBPJyscXEoC9ylnyHWp2XPfncIeYFCarZ1oOuUvXU2Gl2+n9tN/OjHwnoBvggHHnp3AWM2AgjB13OmONStbJwD0aGT2c9jwT+UBrqYvyo9BgOdw/zHAYqyxIdM/xVQLlemu0jCU97bdfpsy5HcQyi14KzZCaSf5UgHVQgLGnBUc1f/bs8qdzDjDRAhnHPgfX/Qt4/TXc1OPQpkwuxD/wv86YZJFkerE/kqCutZ45zLBAjK0VS2nSp67lBrB4LLUqydznpacCmevGCUbvEYby7aZ2uMi2lvGRVcobykKL5sENMx2c2MCvw27LMh003AGGbf1ZCn922zdK8if+GvbSugmNVzBWH/7Xg1+yAGBP/2+Ff1VVYdMw1Em3yYfwff/ROua5N7Bf61IM0P9F/KdZk89sxZ5i0pxKwQnkKTr5Pof9JtgsiLSh6kfmwGF0b/p/R8Otzow+BL12MuMIiHy/bNkIDVRAQznm22lH/+pva37p8nwo/dEa84j+FwwZbR09Prsdtc1MHuYYFUq3OtyMj2IDyW/+adnsMhOzlLxb0le96rcd2svOdQMqVPOcg2KG9qAFH8nevQohqfPj+OkinpGq7/mOyBT4qjiz0H2kVkVERORN9eL/DOQGuJGWxv9f0wXjtvoFTDcPuolqeAhts+gdgYtdK/gpOJYrvJujZajbGkmyWrlOdFXdK1Sj+vT06/BYcuMh+UiF6iQ3ubQL3IYEQpj8lHFsaFWOIsRfgbQX7Pg10U++aYZjNBifNiegbBq4fLQb8Z2yqgkeSvPtMb9FCgv7IvrtJlDJ2vbm3zaDnwwrHk16XTdRKwt5jG9GrOWgwlsKaKRieOhB1ougzEia66NfIulTtopq4dT9I/5q1qMBVqoMMRy8zAYfuzwMf/6avY7ZuHeFNqQi/EkNNTpc5E8w9Me8bnEiZhLnqu+L+K/bjRdaJWze3KpoNQ4X0gz/+827vT6EI8/oMx9HHyVkQ91QCvtkPL44RxoIdk8AK8vJO5Hdd9351uFSPncDO4ESZsBY1/AAApx6AJEUBtQVxBMGh9CN4QQEuqoCN4AHztaZ1OTItIqHo8GyLq4tuctv9lt1pgD3ABaV7tk/q1qb6lyonN6KZPBbKHKsfnvyyvsc4emMGPGP0nwhxeSxp9kHNGuCJC0NFG611dphWABDAtHmCMC08bPIHXyfzCIcYIM/80QiHqgSCasx+roAAA",
       "githubStars": 5,
       "apk": {
         "name": "retro_toolbox_universal.apk",
-        "size": 82444249,
-        "download": "https://github.com/hiitsgabe/retro_toolbox/releases/download/v0.9.8/retro_toolbox_universal.apk",
-        "downloadCount": 5,
+        "size": 82620600,
+        "download": "https://github.com/hiitsgabe/retro_toolbox/releases/download/v1.0.0/retro_toolbox_universal.apk",
+        "manifestPermissions": [
+          {
+            "name": "android.permission.ACCESS_NETWORK_STATE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE"
+          },
+          {
+            "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+          },
+          {
+            "name": "android.permission.INTERNET"
+          },
+          {
+            "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "android.permission.POST_NOTIFICATIONS"
+          },
+          {
+            "name": "android.permission.READ_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+          },
+          {
+            "name": "android.permission.REORDER_TASKS"
+          },
+          {
+            "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+          },
+          {
+            "name": "android.permission.USE_BIOMETRIC"
+          },
+          {
+            "name": "android.permission.USE_FINGERPRINT"
+          },
+          {
+            "name": "android.permission.WAKE_LOCK"
+          },
+          {
+            "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+          },
+          {
+            "name": "moe.shizuku.manager.permission.API_V23"
+          },
+          {
+            "name": "name.rafaismy.retrotoolbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+          }
+        ],
+        "minSdkVersion": 24,
+        "targetSdkVersion": 36,
+        "downloadCount": 2,
         "signatureStatus": "verified",
         "signerSha256Set": [
           "62334d6d33aee0e5d37e60ef597d21438f2f948fe192ac4d9dd339da61dccb37"
@@ -55329,11 +55381,63 @@
       "variants": [
         {
           "name": "retro_toolbox_arm32.apk",
-          "size": 37706285,
-          "versionCode": "1098",
-          "versionName": "0.9.8",
-          "download": "https://github.com/hiitsgabe/retro_toolbox/releases/download/v0.9.8/retro_toolbox_arm32.apk",
-          "downloadCount": 4,
+          "size": 37855880,
+          "versionCode": "1100",
+          "versionName": "1.0.0",
+          "download": "https://github.com/hiitsgabe/retro_toolbox/releases/download/v1.0.0/retro_toolbox_arm32.apk",
+          "manifestPermissions": [
+            {
+              "name": "android.permission.ACCESS_NETWORK_STATE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+            },
+            {
+              "name": "android.permission.INTERNET"
+            },
+            {
+              "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "android.permission.POST_NOTIFICATIONS"
+            },
+            {
+              "name": "android.permission.READ_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+            },
+            {
+              "name": "android.permission.REORDER_TASKS"
+            },
+            {
+              "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+            },
+            {
+              "name": "android.permission.USE_BIOMETRIC"
+            },
+            {
+              "name": "android.permission.USE_FINGERPRINT"
+            },
+            {
+              "name": "android.permission.WAKE_LOCK"
+            },
+            {
+              "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            },
+            {
+              "name": "name.rafaismy.retrotoolbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            }
+          ],
+          "minSdkVersion": 24,
+          "targetSdkVersion": 36,
+          "downloadCount": 2,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "62334d6d33aee0e5d37e60ef597d21438f2f948fe192ac4d9dd339da61dccb37"
@@ -55341,11 +55445,63 @@
         },
         {
           "name": "retro_toolbox_arm64.apk",
-          "size": 39672453,
-          "versionCode": "2098",
-          "versionName": "0.9.8",
-          "download": "https://github.com/hiitsgabe/retro_toolbox/releases/download/v0.9.8/retro_toolbox_arm64.apk",
-          "downloadCount": 15,
+          "size": 39809064,
+          "versionCode": "2100",
+          "versionName": "1.0.0",
+          "download": "https://github.com/hiitsgabe/retro_toolbox/releases/download/v1.0.0/retro_toolbox_arm64.apk",
+          "manifestPermissions": [
+            {
+              "name": "android.permission.ACCESS_NETWORK_STATE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE"
+            },
+            {
+              "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+            },
+            {
+              "name": "android.permission.INTERNET"
+            },
+            {
+              "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "android.permission.POST_NOTIFICATIONS"
+            },
+            {
+              "name": "android.permission.READ_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+            },
+            {
+              "name": "android.permission.REORDER_TASKS"
+            },
+            {
+              "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+            },
+            {
+              "name": "android.permission.USE_BIOMETRIC"
+            },
+            {
+              "name": "android.permission.USE_FINGERPRINT"
+            },
+            {
+              "name": "android.permission.WAKE_LOCK"
+            },
+            {
+              "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+            },
+            {
+              "name": "moe.shizuku.manager.permission.API_V23"
+            },
+            {
+              "name": "name.rafaismy.retrotoolbox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            }
+          ],
+          "minSdkVersion": 24,
+          "targetSdkVersion": 36,
+          "downloadCount": 4,
           "signatureStatus": "verified",
           "signerSha256Set": [
             "62334d6d33aee0e5d37e60ef597d21438f2f948fe192ac4d9dd339da61dccb37"
