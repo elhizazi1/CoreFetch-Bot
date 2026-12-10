@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+local-data/
+
+# Cloudflare local secrets and generated files
+.dev.vars*
+.env*
+.wrangler/
+node_modules/
+pages-dist/
