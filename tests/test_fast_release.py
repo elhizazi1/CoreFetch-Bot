@@ -7,11 +7,12 @@ REPO = 'Owner/Repo'
 SIGN = {'signatureStatus':'verified','signerSha256Set':['a'*64]}
 OLD = {'package':'org.example.app','repository':REPO,'versionCode':'11','versionName':'2.5.0',
        'releaseTag':'2.5.0','publishedAt':'2026-12-01T00:00:00Z','apk':SIGN,
-       'longDescription':'Keep me','localeOverrides':{'ar':{'longDescription':'ابقني'}},
+       'longDescription':'Keep me','shortDescription':'Old summary','screenshots':['https://example.org/old.png'],
+       'sources':{'shortDescription':'shizu_store.json','longDescription':'shizu_store.json','screenshots':'Fastlane'},'localeOverrides':{'ar':{'longDescription':'ابقني'}},
        'shizukuRole':'mandatory','variants':[]}
 NEW = {**OLD,'versionCode':'12','versionName':'2.5.1','version':'2.5.1','releaseTag':'2.5.1',
        'publishedAt':'2026-12-07T21:00:00Z','changelog':'New','longDescription':'Do not replace',
-       'localeOverrides':{},'apk':{**SIGN,'download':'https://github.com/Owner/Repo/releases/download/2.5.1/app.apk'}}
+       'sources':{},'localeOverrides':{},'apk':{**SIGN,'download':'https://github.com/Owner/Repo/releases/download/2.5.1/app.apk'}}
 
 def fixture():
     return {'repos':{'1':{'repo':{'name':REPO},'apps':[copy.deepcopy(OLD)],'last':15,'etag':'old'},
@@ -36,6 +37,31 @@ class Verification(unittest.TestCase):
         self.assertEqual(updated['changelog'],'New')
         before['repos']['1']['apps'][0]=updated
         self.assertEqual(state,before)
+
+    def test_new_release_refreshes_publisher_descriptions_and_screenshots(self):
+        state=fixture()
+        candidate={**NEW,'shortDescription':'  New summary  ','longDescription':'New details',
+                   'screenshots':['https://example.org/new.png']*2,
+                   'sources':{'shortDescription':'shizu_store.json',
+                              'longDescription':'shizu_store.json','screenshots':'Fastlane'}}
+        self.assertEqual(refresh(None,state,REPO,42,pretend(candidate)),'updated')
+        updated=state['repos']['1']['apps'][0]
+        self.assertEqual(updated['shortDescription'],'New summary')
+        self.assertEqual(updated['longDescription'],'New details')
+        self.assertEqual(updated['screenshots'],['https://example.org/new.png'])
+        self.assertEqual(updated['localeOverrides'],OLD['localeOverrides'])
+
+    def test_missing_or_degraded_fields_keep_the_previous_listing(self):
+        for images in ([], ['http://example.org/new.png'], ['https://example.org/good.png','bogus']):
+            state=fixture()
+            candidate={**NEW,'shortDescription':'   ','longDescription':'Only README was available',
+                       'screenshots':images,
+                       'sources':{'shortDescription':'shizu_store.json',
+                                  'longDescription':'README','screenshots':'Fastlane'}}
+            self.assertEqual(refresh(None,state,REPO,42,pretend(candidate)),'updated')
+            updated=state['repos']['1']['apps'][0]
+            for field in ('shortDescription','longDescription','screenshots'):
+                self.assertEqual(updated[field],OLD[field])
 
     def test_guard_does_not_mutate_checkpoint(self):
         rejected=[
