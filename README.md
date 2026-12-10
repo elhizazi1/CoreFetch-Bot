@@ -38,4 +38,4 @@ node --test tests/*.test.cjs cloudflare/scheduler/*.test.mjs
 
 Android build tools are needed for local checks that verify real APK signatures. Keep artifacts pending when required checks cannot run. Use synthetic or redistributable fixtures in tests, and keep credentials, internal state, and deployment configuration out of commits.
 
-This public repository ships code and CI checks only. It does not deploy the live service, use production secrets, or move the existing catalog, Android app, or their history.
+This repository includes local review tools and a guarded catalog-batch workflow. Production execution requires an explicitly enabled deployment; it uses public runners while preserving the private catalog checkpoint and existing storefront. Local tests use fixtures and never deploy the live service.

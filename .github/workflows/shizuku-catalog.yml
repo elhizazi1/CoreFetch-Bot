@@ -1,0 +1,189 @@
+name: CoreFetch catalog batches
+run-name: ${{ inputs.trigger_source == 'cloudflare-discovery' && 'CoreFetch | Discovery batch' || 'CoreFetch | Fast release batch' }}
+on:
+  workflow_dispatch:
+    inputs:
+      trigger_source:
+        type: choice
+        options: [cloudflare-fast-release, cloudflare-discovery]
+        required: true
+      discovery_repo:
+        description: Public repositories queued for new-app verification
+        type: string
+      fast_release_repo:
+        description: Indexed GitHub repositories queued for release verification
+        type: string
+      publish_fast_release:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: corefetch-public-catalog
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: >-
+      github.repository == 'elhizazi1/CoreFetch-Bot' &&
+      github.event.repository.private == false && github.ref == 'refs/heads/main' &&
+      vars.COREFETCH_PUBLIC_WRITES == 'true' && vars.COREFETCH_STATE_REPOSITORY != '' &&
+      ((inputs.trigger_source == 'cloudflare-fast-release' && inputs.fast_release_repo != '' &&
+        inputs.discovery_repo == '' && inputs.publish_fast_release) ||
+       (inputs.trigger_source == 'cloudflare-discovery' && inputs.discovery_repo != '' &&
+        inputs.fast_release_repo == ''))
+    environment: catalog-scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    outputs:
+      staged: ${{ steps.seal.outputs.staged }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Load the private checkpoint read-only
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.COREFETCH_STATE_REPOSITORY }}
+          ref: shizuku-catalog-data
+          path: private-read
+          token: ${{ secrets.COREFETCH_STATE_READ_TOKEN }}
+          persist-credentials: false
+          sparse-checkout: |
+            state.json
+            public/catalog.json
+          sparse-checkout-cone-mode: false
+      - run: python -m pip install -r requirements.txt
+      - name: Ensure Android APK signature verifier
+        run: |
+          set -euo pipefail
+          if ! python -c 'from apk_signatures import command; raise SystemExit(not command())'; then
+            sdkmanager "build-tools;35.0.0"
+          fi
+          python -c 'from apk_signatures import command; import subprocess; subprocess.run([*command(), "version"], check=True)'
+      - name: Verify candidates without printing internal data
+        env:
+          CF_SOURCE: ${{ inputs.trigger_source }}
+          CF_RELEASES: ${{ inputs.fast_release_repo }}
+          CF_DISCOVERY: ${{ inputs.discovery_repo }}
+          GH_TOKEN: ${{ github.token }}
+          COREFETCH_REQUIRE_APK_SIGNATURE: '1'
+        run: |
+          set -euo pipefail
+          umask 077
+          stage="$RUNNER_TEMP/corefetch-stage"
+          mkdir "$stage"
+          cp private-read/state.json "$stage/state.json"
+          git -C private-read rev-parse HEAD > "$stage/base-rev"
+          cp private-read/public/catalog.json "$RUNNER_TEMP/corefetch-public-baseline.json"
+          rm -rf private-read
+          unset GITHUB_STEP_SUMMARY
+          if ! python ops/public_catalog_scan.py "$stage" "$RUNNER_TEMP/corefetch-public-baseline.json" > "$RUNNER_TEMP/corefetch-private-scan.log" 2>&1; then
+            echo 'Catalog verification stopped; nothing was staged.'
+            exit 1
+          fi
+          if [ -f "$stage/output/catalog.json" ]; then
+            echo 'Verified candidate changes were staged.'
+          else
+            echo 'No eligible changes to publish.'
+          fi
+          rm -f "$RUNNER_TEMP/corefetch-private-scan.log"
+      - id: seal
+        name: Seal the checkpoint for this run
+        env:
+          COREFETCH_CHECKPOINT_KEY: ${{ secrets.COREFETCH_CHECKPOINT_KEY }}
+        run: |
+          set -euo pipefail
+          if [ ! -f "$RUNNER_TEMP/corefetch-stage/output/catalog.json" ]; then
+            exit 0
+          fi
+          stage="$RUNNER_TEMP/corefetch-stage"
+          sealed_input="$RUNNER_TEMP/corefetch-envelope-input"
+          mkdir "$sealed_input"
+          cp "$stage/state.json" "$stage/base-rev" "$stage/plan.json" "$sealed_input/"
+          outputs=(catalog.json open-source.json no-source-found.json source-unverified.json review.json fdroid-review.json izzy-review.json report.json runs.json index.html summary.md)
+          for name in "${outputs[@]}"; do cp "$stage/output/$name" "$sealed_input/"; done
+          python ops/checkpoint_envelope.py seal "$sealed_input" "$RUNNER_TEMP/corefetch-checkpoint.bin"
+          rm -rf "$sealed_input"
+          rm -rf "$RUNNER_TEMP/corefetch-stage"
+          printf 'staged=true\n' >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: steps.seal.outputs.staged == 'true'
+        with:
+          name: corefetch-verified-envelope-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/corefetch-checkpoint.bin
+          if-no-files-found: error
+          retention-days: 1
+  persist:
+    needs: scan
+    if: needs.scan.result == 'success' && needs.scan.outputs.staged == 'true'
+    environment: catalog-write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/download-artifact@v4
+        with:
+          name: corefetch-verified-envelope-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/sealed-corefetch
+      - name: Load the latest private catalog
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.COREFETCH_STATE_REPOSITORY }}
+          ref: shizuku-catalog-data
+          path: private-data
+          token: ${{ secrets.COREFETCH_STATE_WRITE_TOKEN }}
+          persist-credentials: false
+      - run: python -m pip install -r requirements.txt
+      - name: Verify and preserve the existing catalog
+        env:
+          COREFETCH_CHECKPOINT_KEY: ${{ secrets.COREFETCH_CHECKPOINT_KEY }}
+          CF_SOURCE: ${{ inputs.trigger_source }}
+          CF_RELEASES: ${{ inputs.fast_release_repo }}
+          CF_DISCOVERY: ${{ inputs.discovery_repo }}
+        run: |
+          set -euo pipefail
+          umask 077
+          base="$(git -C private-data rev-parse HEAD)"
+          incoming="$RUNNER_TEMP/corefetch-incoming"
+          python ops/checkpoint_envelope.py open "$RUNNER_TEMP/sealed-corefetch/corefetch-checkpoint.bin" "$incoming"
+          mkdir "$incoming/output"
+          outputs=(catalog.json open-source.json no-source-found.json source-unverified.json review.json fdroid-review.json izzy-review.json report.json runs.json index.html summary.md)
+          for name in "${outputs[@]}"; do mv "$incoming/$name" "$incoming/output/"; done
+          if ! python site/build_public.py --catalog "$incoming/output/catalog.json" --destination "$RUNNER_TEMP/corefetch-site" > "$RUNNER_TEMP/corefetch-private-build.log" 2>&1; then
+            echo 'Catalog projection failed; private checkpoint was not changed.'
+            exit 1
+          fi
+          kind='release'; repos="$CF_RELEASES"
+          if [ "$CF_SOURCE" = 'cloudflare-discovery' ]; then kind='discovery'; repos="$CF_DISCOVERY"; fi
+          if ! python ops/private_catalog_writer.py --private private-data --incoming "$incoming" --site "$RUNNER_TEMP/corefetch-site" --base "$base" --kind "$kind" --repos "$repos" > "$RUNNER_TEMP/corefetch-persist.log" 2>&1; then
+            echo 'Checkpoint validation did not pass; no catalog files were published.'
+            exit 1
+          fi
+          grep -E '^(Applied [0-9]+ verified changes; [0-9]+ prior catalog entries retained\.|No eligible catalog changes; live catalog left unchanged\.)$' "$RUNNER_TEMP/corefetch-persist.log"
+      - name: Fast-forward the private data branch only
+        env:
+          STATE_WRITE_TOKEN: ${{ secrets.COREFETCH_STATE_WRITE_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd private-data
+          git add -- state.json public/catalog.json public/release-watch.json
+          if [ -f output/runs.json ]; then git add -- output/runs.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Update CoreFetch data from a verified public-runner batch'
+          auth="$(printf 'x-access-token:%s' "$STATE_WRITE_TOKEN" | base64 -w0)"
+          printf '::add-mask::%s\n' "$auth"
+          if ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/shizuku-catalog-data > "$RUNNER_TEMP/private-push.log" 2>&1; then
+            echo 'Private write was refused or checkpoint advanced; the existing catalog was not overwritten.'
+            exit 1
+          fi
+          echo 'Verified batch saved to the private catalog branch.'
