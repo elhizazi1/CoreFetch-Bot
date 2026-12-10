@@ -1,0 +1,10 @@
+{
+  "package_name": "org.example.app",
+  "requires_shizuku": false,
+  "shizuku_usage_profile": {
+    "scope": "additional_feature",
+    "feature": "Permission management",
+    "core_works_without_shizuku": true,
+    "same_feature_alternatives": ["root"]
+  }
+}

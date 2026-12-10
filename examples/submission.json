@@ -1,0 +1,6 @@
+{
+  "repository": "OWNER/REPO",
+  "package": "com.example.app",
+  "role": "secondary",
+  "evidence": "Explain exactly which auxiliary feature needs Shizuku. Include a link to the release tag, documentation, or relevant source lines."
+}

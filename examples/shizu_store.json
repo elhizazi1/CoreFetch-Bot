@@ -1,0 +1,25 @@
+{
+  "package_name": "org.example.app",
+  "name": "Example App",
+  "short_description": "A short description of the app.",
+  "long_description": "The main app works without Shizuku. Shizuku can be used for the additional protected-folder feature.",
+  "icon": "assets/icon.png",
+  "requires_shizuku": false,
+  "shizuku_role": "secondary",
+  "shizuku_usage_profile": {
+    "scope": "additional_feature",
+    "feature": "Protected-folder access",
+    "core_works_without_shizuku": true,
+    "same_feature_alternatives": []
+  },
+  "app_website": "https://example.org",
+  "locales": {
+    "ar": {
+      "detailed_description": "يعمل التطبيق دون Shizuku. ويمكن استخدامه لميزة إضافية.",
+      "banner_url": "assets/banner-ar.png"
+    },
+    "en": {
+      "detailed_description": "The main app works without Shizuku. Shizuku can be used for the additional protected-folder feature."
+    }
+  }
+}
