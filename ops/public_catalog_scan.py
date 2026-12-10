@@ -8,7 +8,7 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from discovery_batch import names
-from fast_release import target_repositories
+from fast_release import batch_targets
 
 
 def main():
@@ -18,7 +18,7 @@ def main():
     raw_discovery=os.environ.get('CF_DISCOVERY','')
     if source=='cloudflare-fast-release' and raw_releases and not raw_discovery:
         kind='release'
-        repos=target_repositories(raw_releases)
+        repos=tuple(slug+('@'+sha if sha else '') for slug,sha in batch_targets(raw_releases))
         args=['fast_release.py','--workspace',stage,'--repo',','.join(repos)]
     elif source=='cloudflare-discovery' and raw_discovery and not raw_releases:
         kind='discovery'

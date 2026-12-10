@@ -12,7 +12,7 @@ sys.path.insert(0,str(ROOT/'site'))
 
 from apk_signatures import verified_signers
 from discovery_batch import merge_public, names
-from fast_release import merge_release, target_repositories
+from fast_release import batch_targets, DISPLAY_FIELDS, display_patch, merge_release, target_repositories
 from publish_details import release_index
 from verify_release_delta import app_map, verify
 
@@ -43,6 +43,52 @@ def targeted_release_patch(before,candidate,allowed):
         updated['generatedAt']=candidate.get('generatedAt') or before.get('generatedAt')
         verify(before,updated,allowed)
     return updated,count
+
+
+def targeted_metadata_patch(before, candidate, old, staged, targets):
+    incoming = app_map(candidate)
+    acknowledged = {repo: sha for repo, sha in targets.items()
+                    if (staged.get('metadataChecked') or {}).get(repo) == sha
+                    }
+    updated_state = copy.deepcopy(old)
+    proven = {}
+    for rid, prior in old['repos'].items():
+        repo = str((prior.get('repo') or {}).get('name', '')).casefold()
+        if repo not in acknowledged:
+            continue
+        fresh = staged['repos'].get(rid)
+        if (not fresh or fresh.get('repo') != prior.get('repo') or
+                {a['package'] for a in prior['apps']} != {a['package'] for a in fresh['apps']}):
+            raise ValueError('Metadata target changed repository or membership')
+        by_package = {a['package']: a for a in fresh['apps']}
+        for index, base in enumerate(prior['apps']):
+            new = by_package[base['package']]
+            not_display = (base.keys() | new.keys()) - DISPLAY_FIELDS - {'sources'}
+            if any(base.get(k) != new.get(k) for k in not_display):
+                raise ValueError('Metadata target altered verified release fields')
+            for field in DISPLAY_FIELDS:
+                if new.get(field) != base.get(field) and field not in display_patch(
+                    {k:v for k,v in base.items() if k != 'sources'},
+                    {k:v for k,v in new.items() if k != 'sources'}):
+                    raise ValueError('Metadata target attempted to erase or publish invalid fields')
+            fields = {k for k in DISPLAY_FIELDS if base.get(k) != new.get(k)}
+            proven[(base['package'], repo)] = fields
+            updated_state['repos'][rid]['apps'][index] = copy.deepcopy(new)
+    updated_state.setdefault('metadataChecked', {}).update(acknowledged)
+    rows=[]
+    total=0
+    for orig in before['apps']:
+        k=(orig['package'],orig.get('distribution') or 'github')
+        new=incoming.get(k,{})
+        repo=slug(orig)
+        fields=proven.get((orig['package'],repo),set())
+        if k[1] != 'github' or not fields or slug(new)!=repo:
+            rows.append(orig)
+            continue
+        patch=display_patch(orig,{k:v for k,v in new.items() if k in fields})
+        rows.append({**orig,**patch})
+        total+=bool(patch)
+    return {**before,'apps':rows},updated_state,total,acknowledged
 
 
 def verified_state(old,new,allowed,after,prior,kind):
@@ -108,29 +154,46 @@ def main():
     o=p.parse_args()
     if not re.fullmatch('[a-f0-9]{40}',o.base) or (o.incoming/'base-rev').read_text().strip()!=o.base:
         raise SystemExit('Private checkpoint moved; leaving the live catalog unchanged.')
-    selected=target_repositories(o.repos) if o.kind=='release' else names(o.repos)
+    targets=batch_targets(o.repos) if o.kind=='release' else ()
+    selected=(tuple(slug+('@'+sha if sha else '') for slug,sha in targets)
+              if o.kind=='release' else names(o.repos))
     plan=json.loads((o.incoming/'plan.json').read_text())
     if plan!={'kind':o.kind,'repos':list(selected)}:
         raise SystemExit('Dispatch plan does not match checkpoint.')
-    allowed={x.casefold() for x in selected}
+    allowed=({slug.casefold() for slug,sha in targets if not sha} if o.kind=='release'
+             else {x.casefold() for x in selected})
     public=o.private/'public'
     before=json.loads((public/'catalog.json').read_text())
     candidate=json.loads((o.site/'catalog.json').read_text())
     merged,count=(targeted_release_patch if o.kind=='release' else merge_public)(before,candidate,allowed)
-    if not count:
-        print('No eligible catalog changes; live catalog left unchanged.')
-        return
     old=json.loads((o.private/'state.json').read_text())
     staged=json.loads((o.incoming/'state.json').read_text())
-    internal=verified_state(old,staged,allowed,merged,before,o.kind)
-    # Write the intended data only, never deployment code. The workflow then does a non-force fast-forward push.
+    internal=verified_state(old,staged,allowed,merged,before,o.kind) if count else old
+    acknowledgements={}
+    if o.kind=='release' and (meta_targets := {slug.casefold():sha for slug,sha in targets if sha}):
+        merged, internal, new_count, acknowledgements = targeted_metadata_patch(
+            merged,candidate,internal,staged,meta_targets)
+        count += new_count
+        if new_count:
+            merged['generatedAt']=candidate['generatedAt']
+    if not count and not acknowledgements:
+        print('No eligible catalog changes; live catalog left unchanged.')
+        return
     (o.private/'state.json').write_text(json.dumps(internal,ensure_ascii=False,indent=2)+'\n')
-    (public/'catalog.json').write_text(json.dumps(merged,ensure_ascii=False,indent=2)+'\n')
-    (public/'release-watch.json').write_text(json.dumps(release_index(merged),ensure_ascii=True,separators=(',',':')))
+    if count:
+        (public/'catalog.json').write_text(json.dumps(merged,ensure_ascii=False,indent=2)+'\n')
+    index=release_index(merged)
+    allowed_keys={row[0].casefold() for row in index['priority']+index['regular']}
+    index['metadataChecked']={repo:sha for repo,sha in (internal.get('metadataChecked') or {}).items()
+                              if repo in allowed_keys and re.fullmatch('[a-f0-9]{40}',sha)}
+    (public/'release-watch.json').write_text(json.dumps(index,ensure_ascii=True,separators=(',',':')))
     (o.private/'output').mkdir(exist_ok=True)
     if isinstance(internal.get('history'),list):
         (o.private/'output'/'runs.json').write_text(json.dumps(internal['history'],ensure_ascii=False,indent=2)+'\n')
-    print(f'Applied {count} verified changes; {len(before["apps"])} prior catalog entries retained.')
+    if count:
+        print(f'Applied {count} verified changes; {len(before["apps"])} prior catalog entries retained.')
+    else:
+        print('No eligible catalog changes; live catalog left unchanged.')
 
 
 if __name__=='__main__':
