@@ -1,6 +1,7 @@
 import copy
 import unittest
 from ops.private_catalog_writer import targeted_release_patch, verified_state, merge_public
+from verify_release_delta import verify
 
 SIGNER='a'*64
 
@@ -37,6 +38,26 @@ class PublicRunnerPublication(unittest.TestCase):
         self.assertEqual(verified['runs'],['keep'])
         self.assertEqual(verified['repos']['43'],self.state['repos']['43'])
         self.assertEqual(verified['repos']['42']['apps'][0]['releaseTag'],'v2')
+
+    def test_publish_verified_metadata_and_keep_other_catalog_fields(self):
+        self.a.update(shortDescription='old',longDescription='preserve',screenshots=['https://example.org/old.png'])
+        new={**row('dev.sample.a','some/first','v2',2),'shortDescription':'new',
+             'longDescription':' ', 'screenshots':['https://example.org/new.png']}
+        after,count=targeted_release_patch(self.before,{'apps':[new]},{'some/first'})
+        self.assertEqual(count,1)
+        self.assertEqual(after['apps'][0]['shortDescription'],'new')
+        self.assertEqual(after['apps'][0]['longDescription'],'preserve')
+        self.assertEqual(after['apps'][0]['screenshots'],['https://example.org/new.png'])
+        self.assertEqual(after['apps'][1],self.b)
+        stage=copy.deepcopy(self.state)
+        stage['repos']['42']['apps']=[new]
+        updated=verified_state(self.state,stage,{'some/first'},after,self.before,'release')
+        self.assertEqual(updated['repos']['42']['apps'][0]['screenshots'],['https://example.org/new.png'])
+        for unsolicited in ({'shortDescription':'empty old tag'},
+                            {'screenshots':[]},{'screenshots':['https://x.example/a', 'http://bad.example/b']}):
+            invalid={**self.before,'apps':[{**self.a,**unsolicited},self.b]}
+            with self.assertRaises(ValueError):
+                verify(self.before,invalid,{'some/first'})
 
     def test_changed_signer_and_injected_membership_cannot_publish(self):
         wrong=row('dev.sample.a','some/first','v2',2,'b'*64)
