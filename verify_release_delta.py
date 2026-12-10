@@ -3,6 +3,8 @@ import argparse
 import json
 from pathlib import Path
 
+from fast_release import DISPLAY_FIELDS, display_patch, instant, version_code
+
 # catalog build derives some release-specific fields from the new APK.
 RELEASE_FIELDS = frozenset({
     'releaseTag', 'version', 'versionName', 'versionCode', 'releaseUrl',
@@ -30,10 +32,18 @@ def verify(old, new, allowed_repos):
             continue
         if key[1] != 'github' or original.get('repository', '').casefold() not in allowed_repos:
             raise ValueError("Targeted publish changed an unrelated app")
-        other = (set(original) | set(candidate)) - RELEASE_FIELDS
+        other = (set(original) | set(candidate)) - RELEASE_FIELDS - DISPLAY_FIELDS
         if any((field in original) != (field in candidate) or original.get(field) != candidate.get(field)
                for field in other):
             raise ValueError("Targeted publish changed non-release metadata")
+        metadata = {k for k in DISPLAY_FIELDS
+                    if (k in original) != (k in candidate) or original.get(k) != candidate.get(k)}
+        if metadata and (
+                metadata != display_patch(original, candidate).keys() or
+                candidate.get('releaseTag') == original.get('releaseTag') or
+                version_code(candidate) <= version_code(original) or
+                instant(candidate.get('publishedAt')) <= instant(original.get('publishedAt'))):
+            raise ValueError("Display metadata did not accompany a valid newer release")
         changed += 1
     if not changed:
         raise ValueError("No publishable release changes")
